@@ -519,5 +519,12 @@
   {"id":"pikeville-ky","name":"Pikeville","state":"KY","lat":37.4793,"lng":-82.5188},
   {"id":"kennebunkport-me","name":"Kennebunkport","state":"ME","lat":43.3618,"lng":-70.4767},
   {"id":"keller-tx","name":"Keller","state":"TX","lat":32.9346,"lng":-97.2517},
-  {"id":"arlington-tx","name":"Arlington","state":"TX","lat":32.7357,"lng":-97.1081}
+  {"id":"arlington-tx","name":"Arlington","state":"TX","lat":32.7357,"lng":-97.1081},
+  {"id":"sallisaw-ok","name":"Sallisaw","state":"OK","lat":35.4604,"lng":-94.7875},
+  {"id":"dardanelle-ar","name":"Dardanelle","state":"AR","lat":35.2231,"lng":-93.1579},
+  {"id":"nashville-ar","name":"Nashville","state":"AR","lat":33.9457,"lng":-93.8471},
+  {"id":"mountain-home-ar","name":"Mountain Home","state":"AR","lat":36.3353,"lng":-92.3852},
+  {"id":"clarksville-ar","name":"Clarksville","state":"AR","lat":35.4715,"lng":-93.4666},
+  {"id":"atkins-ar","name":"Atkins","state":"AR","lat":35.2465,"lng":-92.9366},
+  {"id":"evening-shade-ar","name":"Evening Shade","state":"AR","lat":36.0712,"lng":-91.6204}
 ]
