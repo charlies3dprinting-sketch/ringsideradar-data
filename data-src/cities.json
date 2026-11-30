@@ -557,5 +557,6 @@
   {"id":"gliwice-poland","name":"Gliwice","state":"Poland","lat":50.2945,"lng":18.6714},
   {"id":"amsterdam-netherlands","name":"Amsterdam","state":"Netherlands","lat":52.3676,"lng":4.9041},
   {"id":"stockholm-sweden","name":"Stockholm","state":"Sweden","lat":59.3293,"lng":18.0686},
-  {"id":"budapest-hungary","name":"Budapest","state":"Hungary","lat":47.4979,"lng":19.0402}
+  {"id":"budapest-hungary","name":"Budapest","state":"Hungary","lat":47.4979,"lng":19.0402},
+  {"id":"paris-ar","name":"Paris","state":"AR","lat":35.292,"lng":-93.7299}
 ]
