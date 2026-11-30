@@ -174,6 +174,11 @@ list) to see whether a newer edition than the one in pwi.txt is out.
 PWI ranks are used inside the ranking formula only; the app does not display them. Mention any new PWI list in the
 summary.
 
+## 6b. Ranking settings (`data-src/ranking.json`, only when Charlie asks for a ranking change)
+The numbers in `data-src/ranking.json` override the app's ranking defaults (app 1.2.8+; older apps ignore them), so a
+weighting change Charlie approves ships with the next data push, no store release. Prototype the change on the
+current bundle first and show Charlie the projected top 25 before pushing. The README explains each number.
+
 ## Rules
 - Only record facts found in a source this run. Put the page in a show's `source` field.
 - Never invent results, cards, times or champions. Unknown time → `"TBA"`.

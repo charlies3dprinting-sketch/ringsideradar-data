@@ -398,7 +398,16 @@ if (fs.existsSync(out)) for (const [k, v] of Object.entries(files)) fs.writeFile
 
 const bundleDir = path.join(root, 'data-bundle');
 fs.mkdirSync(bundleDir, { recursive: true });
-fs.writeFileSync(path.join(bundleDir, 'ringsideradar-data.json'), JSON.stringify({ version: 1, ...files }));
+// Ranking settings (data-src/ranking.json): numbers only; they override the app's defaults (app 1.2.8+).
+const ranking = {};
+if (fs.existsSync(src('ranking.json'))) {
+  for (const [k, v] of Object.entries(readJson('ranking.json'))) {
+    if (k.startsWith('_')) continue;
+    if (typeof v !== 'number' || !Number.isFinite(v)) { console.error(`✗ data-src/ranking.json: ${k} must be a number`); process.exit(1); }
+    ranking[k] = v;
+  }
+}
+fs.writeFileSync(path.join(bundleDir, 'ringsideradar-data.json'), JSON.stringify({ version: 1, ...files, ranking }));
 
 console.log(`✓ PWI lists: ${pwi.map((l) => `${l.id} (${l.size})`).join(', ') || 'none'}; ${wrestlers.filter((w) => w.pwi).length} wrestlers ranked by PWI`);
 console.log(`✓ ${promotions.length} promotions, ${wrestlers.length} wrestlers, ${titles.length} titles, ${reigns.length} reigns, ${results.length} results, ${shows.length} shows (${past.length} past, ${moved.length} archived now), ${cities.length} cities`);
