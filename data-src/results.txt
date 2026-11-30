@@ -453,3 +453,5 @@
 2026-11-19|wopen|TJ Crawford|Brett Mettro|-
 2026-11-21|beyond|Anthony Vecchio|Jodi Aura|-
 2026-11-21|beyond|Kylon King|23 Hazard|-
+2026-11-27|wwe|Chelsea Green|Blake Monroe|-
+2026-11-28|wwe|Liv Morgan|Becky Lynch|wwe-ww

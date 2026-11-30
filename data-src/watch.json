@@ -1,6 +1,6 @@
 {
  "_help": "Watch tab. series = weekly shows (day 0=Sun..6=Sat, time in tz, access free|sub|ppv). specials = one-off PLEs/PPVs/streaming specials. changes = date-specific moves or pre-emptions for a series (off: true, or to: new date / time). Only list what a source confirms. Times are local to tz. platforms = streaming services indie promotions use (from promotions.json `watch`): access free|sub, null = not a stream. Every upcoming indie show (tier 1-3) whose promotion lists one of these is added to specials automatically for the next indieDays days, sorted by date, majors first.",
- "updated": "2026-11-16",
+ "updated": "2026-11-30",
  "platforms": {
   "IWTV": {
    "access": "sub",
@@ -1159,6 +1159,202 @@
    "name": "Power Pro Lucha: Powerquest",
    "date": "2027-01-16",
    "time": "18:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-wopen-2026-12-07",
+   "promotion": "wopen",
+   "name": "Wrestling Open RI Ep 78",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-wopen-2026-12-03",
+   "promotion": "wopen",
+   "name": "Wrestling Open Ep 257",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-revolver-2026-12-03",
+   "promotion": "revolver",
+   "name": "Wrestling REVOLVER: Season Finale 2026",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-wopen-2026-12-10",
+   "promotion": "wopen",
+   "name": "Wrestling Open Ep 258",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-wopen-2026-12-17",
+   "promotion": "wopen",
+   "name": "Wrestling Open Ep 259",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-shiny-shoes-presen-2026-12-19",
+   "promotion": "shiny-shoes-presen",
+   "name": "Shiny Shoes Presents: Death Of A Showgirl",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-wopen-2026-12-24",
+   "promotion": "wopen",
+   "name": "Wrestling Open Ep 260",
+   "date": "2026-12-24",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-czw-2026-12-26",
+   "promotion": "czw",
+   "name": "CZW: Cerebral",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-blitzkrieg-pro-2026-12-31",
+   "promotion": "blitzkrieg-pro",
+   "name": "Blitzkrieg Pro: For Anybody, But Not Everyone",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-immortalcw-2026-12-31",
+   "promotion": "immortalcw",
+   "name": "Immortal Championship Wrestling: New Years Evolution 2026",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-wopen-2026-12-31",
+   "promotion": "wopen",
+   "name": "Wrestling Open Ep 261",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-beyond-2026-12-31",
+   "promotion": "beyond",
+   "name": "Beyond Wrestling: Heavy Lives The Crown 2026",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-pwjunkie-2027-01-02",
+   "promotion": "pwjunkie",
+   "name": "Pro Wrestling Junkie: New Year New Enemies",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-pwjunkie-2027-01-31",
+   "promotion": "pwjunkie",
+   "name": "Pro Wrestling Junkie: Dreams Come True",
+   "date": "2027-01-31",
+   "time": "17:00",
    "tz": "America/New_York",
    "where": [
     "IWTV"
