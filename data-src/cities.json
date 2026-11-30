@@ -558,5 +558,6 @@
   {"id":"amsterdam-netherlands","name":"Amsterdam","state":"Netherlands","lat":52.3676,"lng":4.9041},
   {"id":"stockholm-sweden","name":"Stockholm","state":"Sweden","lat":59.3293,"lng":18.0686},
   {"id":"budapest-hungary","name":"Budapest","state":"Hungary","lat":47.4979,"lng":19.0402},
-  {"id":"paris-ar","name":"Paris","state":"AR","lat":35.292,"lng":-93.7299}
+  {"id":"paris-ar","name":"Paris","state":"AR","lat":35.292,"lng":-93.7299},
+  {"id":"st-joseph-mo","name":"St. Joseph","state":"MO","lat":39.7686,"lng":-94.8466}
 ]
