@@ -37,7 +37,6 @@
   <url><loc>https://ringsideradar.com/promotion/wopen</loc></url>
   <url><loc>https://ringsideradar.com/promotion/aiwf-mid-atlantic</loc></url>
   <url><loc>https://ringsideradar.com/promotion/880-wrestling</loc></url>
-  <url><loc>https://ringsideradar.com/promotion/ryse-wrestling</loc></url>
   <url><loc>https://ringsideradar.com/promotion/zero1usa</loc></url>
   <url><loc>https://ringsideradar.com/promotion/prosouth-wrestling</loc></url>
   <url><loc>https://ringsideradar.com/promotion/ssw</loc></url>
@@ -54,7 +53,6 @@
   <url><loc>https://ringsideradar.com/promotion/pro-thunder</loc></url>
   <url><loc>https://ringsideradar.com/promotion/spo</loc></url>
   <url><loc>https://ringsideradar.com/promotion/fspw</loc></url>
-  <url><loc>https://ringsideradar.com/promotion/ufo</loc></url>
   <url><loc>https://ringsideradar.com/promotion/axw</loc></url>
   <url><loc>https://ringsideradar.com/promotion/apw</loc></url>
   <url><loc>https://ringsideradar.com/promotion/explosive-pro</loc></url>
@@ -166,7 +164,6 @@
   <url><loc>https://ringsideradar.com/promotion/new-world-extreme</loc></url>
   <url><loc>https://ringsideradar.com/promotion/ascension-pro</loc></url>
   <url><loc>https://ringsideradar.com/promotion/grit-city-cw</loc></url>
-  <url><loc>https://ringsideradar.com/promotion/big-time-wrestling</loc></url>
   <url><loc>https://ringsideradar.com/promotion/wdwa</loc></url>
   <url><loc>https://ringsideradar.com/promotion/sicw</loc></url>
   <url><loc>https://ringsideradar.com/promotion/oscw</loc></url>
@@ -466,6 +463,25 @@
   <url><loc>https://ringsideradar.com/promotion/alliance-pro-wrest</loc></url>
   <url><loc>https://ringsideradar.com/promotion/memphis-wrestling</loc></url>
   <url><loc>https://ringsideradar.com/promotion/dallas-ft-worth-a</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/mid-south-wrestlin</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/aftermath-pro-2</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/southern-champions</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/strong-style-lucha</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/unsanctioned-pro</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/buckeye-championsh</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/mon-valley-pro-wre</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/ufo</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/wrestle-against-hu</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/renegade-wrestling</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/ryse-wrestling</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/uwe</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/prospect-pro-wrest</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/shiny-shoes-presen</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/house-of-pain</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/all-star-wrestling-2</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/victory-championsh</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/battleground-wrest</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/big-time-wrestling</loc></url>
   <url><loc>https://ringsideradar.com/promotion/awesome-cw</loc></url>
   <url><loc>https://ringsideradar.com/promotion/uprising</loc></url>
   <url><loc>https://ringsideradar.com/promotion/esw</loc></url>
@@ -473,6 +489,7 @@
   <url><loc>https://ringsideradar.com/promotion/upw-ky</loc></url>
   <url><loc>https://ringsideradar.com/promotion/nywc</loc></url>
   <url><loc>https://ringsideradar.com/promotion/action-wrestling</loc></url>
+  <url><loc>https://ringsideradar.com/promotion/blitzkrieg-pro</loc></url>
   <url><loc>https://ringsideradar.com/wrestler/aaron-wolf</loc></url>
   <url><loc>https://ringsideradar.com/wrestler/ace-austin</loc></url>
   <url><loc>https://ringsideradar.com/wrestler/action-andretti</loc></url>
@@ -1488,14 +1505,12 @@
   <url><loc>https://ringsideradar.com/title/gcw-tag</loc></url>
   <url><loc>https://ringsideradar.com/title/aiw-tag</loc></url>
   <url><loc>https://ringsideradar.com/title/ncg-tag</loc></url>
-  <url><loc>https://ringsideradar.com/show/wopen-2026-11-30</loc></url>
-  <url><loc>https://ringsideradar.com/show/wwe-2026-11-30</loc></url>
-  <url><loc>https://ringsideradar.com/show/wwn-2026-11-30</loc></url>
   <url><loc>https://ringsideradar.com/show/iwa-unlimited-2026-12-01</loc></url>
   <url><loc>https://ringsideradar.com/show/nxt-2026-12-01</loc></url>
   <url><loc>https://ringsideradar.com/show/spartan-pro-2026-12-01</loc></url>
   <url><loc>https://ringsideradar.com/show/aew-2026-12-02</loc></url>
   <url><loc>https://ringsideradar.com/show/880-wrestling-2026-12-03</loc></url>
+  <url><loc>https://ringsideradar.com/show/ascend-pro-2026-12-03</loc></url>
   <url><loc>https://ringsideradar.com/show/f1rst-2026-12-03</loc></url>
   <url><loc>https://ringsideradar.com/show/ovw-2026-12-03</loc></url>
   <url><loc>https://ringsideradar.com/show/rmp-2026-12-03</loc></url>
@@ -1519,13 +1534,16 @@
   <url><loc>https://ringsideradar.com/show/southern-f-2026-12-04</loc></url>
   <url><loc>https://ringsideradar.com/show/spw-2026-12-04</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2026-12-04</loc></url>
+  <url><loc>https://ringsideradar.com/show/ufo-2026-12-04</loc></url>
   <url><loc>https://ringsideradar.com/show/uprising-2026-12-04</loc></url>
   <url><loc>https://ringsideradar.com/show/wwe-2026-12-04</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2026-12-04</loc></url>
   <url><loc>https://ringsideradar.com/show/814-wrestling-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/aaa-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/accw-2026-12-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/acw-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/aew-2026-12-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/aftermath-pro-2-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/destination-pro-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/dreamwave-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/epw-2026-12-05</loc></url>
@@ -1534,9 +1552,11 @@
   <url><loc>https://ringsideradar.com/show/icw-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/icwa-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/ignite-pro-wrestli-2026-12-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/ijw-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/iwc-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/iwe-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/lwa-2026-12-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/mon-valley-pro-wre-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/mrchainsaw-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/nxt-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2026-12-05</loc></url>
@@ -1550,12 +1570,16 @@
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/rpw-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/rwe-2026-12-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-champions-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/super-star-wrestli-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/supreme-wrestling-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/the-dynasty-2026-12-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/the-establishment-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/the-superwrestlers-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/tiger-pro-2026-12-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/wfc-2026-12-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/wrestling-theology-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/wwe-2026-12-05</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2026-12-06</loc></url>
   <url><loc>https://ringsideradar.com/show/battlefront-pro-wr-2026-12-06</loc></url>
@@ -1583,8 +1607,10 @@
   <url><loc>https://ringsideradar.com/show/wopen-2026-12-10</loc></url>
   <url><loc>https://ringsideradar.com/show/wwa4-2026-12-10</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2026-12-11</loc></url>
+  <url><loc>https://ringsideradar.com/show/bizarre-undergroun-2026-12-11</loc></url>
   <url><loc>https://ringsideradar.com/show/chaotic-wrestling-2026-12-11</loc></url>
   <url><loc>https://ringsideradar.com/show/explosive-pro-2026-12-11</loc></url>
+  <url><loc>https://ringsideradar.com/show/hog-2026-12-11</loc></url>
   <url><loc>https://ringsideradar.com/show/lost-art-of-wrestl-2026-12-11</loc></url>
   <url><loc>https://ringsideradar.com/show/lucha-boom-2026-12-11</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2026-12-11</loc></url>
@@ -1598,26 +1624,34 @@
   <url><loc>https://ringsideradar.com/show/wwn-2026-12-11</loc></url>
   <url><loc>https://ringsideradar.com/show/aiwf-mid-atlantic-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/coastalcw-2026-12-12</loc></url>
-  <url><loc>https://ringsideradar.com/show/dcw-2026-12-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/dcw-2026-12-12-fuquay-varina-nc</loc></url>
+  <url><loc>https://ringsideradar.com/show/dcw-2026-12-12-fuquay-varina-nc-2</loc></url>
   <url><loc>https://ringsideradar.com/show/insurgence-pro-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/kentucky-cw-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/magnolia-champions-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/magnum-wrestling-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/matw-2026-12-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/mega-championship-2026-12-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/mid-states-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/pwd-2026-12-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/renegade-wrestling-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/rwe-2026-12-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/ryse-wrestling-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/signal-ten-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-cha-2026-12-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/superhavoc-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/superior-champions-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/supreme-wrestling-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/susquehanna-organi-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2026-12-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/the-establishment-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/victorypro-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/wlw-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/wwe-2026-12-12</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2026-12-13</loc></url>
+  <url><loc>https://ringsideradar.com/show/capital-pro-wrestl-2026-12-13</loc></url>
   <url><loc>https://ringsideradar.com/show/deep-south-2026-12-13</loc></url>
   <url><loc>https://ringsideradar.com/show/discover-pro-wrest-2026-12-13</loc></url>
   <url><loc>https://ringsideradar.com/show/masters-of-wrestli-2026-12-13</loc></url>
@@ -1647,6 +1681,7 @@
   <url><loc>https://ringsideradar.com/show/wwe-2026-12-17-trenton-nj</loc></url>
   <url><loc>https://ringsideradar.com/show/907-pro-wrestling-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2026-12-18</loc></url>
+  <url><loc>https://ringsideradar.com/show/efw-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/ewf-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/explosive-pro-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/icwmke-2026-12-18</loc></url>
@@ -1657,6 +1692,7 @@
   <url><loc>https://ringsideradar.com/show/southern-f-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/tna-2026-12-18</loc></url>
+  <url><loc>https://ringsideradar.com/show/wrestle-against-hu-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/wwe-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2026-12-18</loc></url>
   <url><loc>https://ringsideradar.com/show/907-pro-wrestling-2026-12-19</loc></url>
@@ -1664,18 +1700,25 @@
   <url><loc>https://ringsideradar.com/show/aew-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/crusade-pro-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2026-12-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/house-of-pain-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/hub-city-wrestling-2026-12-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/mid-states-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/pro-wrestling-grin-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/pwl-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/rebel-spirit-pro-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2026-12-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/rsw-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/rwe-2026-12-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/shiny-shoes-presen-2026-12-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/strong-style-lucha-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/supreme-wrestling-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/tcw-2-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2026-12-19</loc></url>
   <url><loc>https://ringsideradar.com/show/tna-2026-12-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/unsanctioned-pro-2026-12-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/all-star-wrestling-2-2026-12-20</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2026-12-20</loc></url>
   <url><loc>https://ringsideradar.com/show/east-los-lucha-2026-12-20</loc></url>
   <url><loc>https://ringsideradar.com/show/full-impact-pro-2026-12-20</loc></url>
@@ -1695,6 +1738,7 @@
   <url><loc>https://ringsideradar.com/show/wopen-2026-12-24</loc></url>
   <url><loc>https://ringsideradar.com/show/wwa4-2026-12-24</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2026-12-25</loc></url>
+  <url><loc>https://ringsideradar.com/show/big-time-wrestling-2026-12-25</loc></url>
   <url><loc>https://ringsideradar.com/show/etcw-2026-12-25</loc></url>
   <url><loc>https://ringsideradar.com/show/explosive-pro-2026-12-25</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2026-12-25</loc></url>
@@ -1704,10 +1748,12 @@
   <url><loc>https://ringsideradar.com/show/southern-f-2026-12-25</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2026-12-25</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2026-12-25</loc></url>
+  <url><loc>https://ringsideradar.com/show/3lw-2026-12-26</loc></url>
   <url><loc>https://ringsideradar.com/show/aaa-2026-12-26</loc></url>
   <url><loc>https://ringsideradar.com/show/aaw-2026-12-26</loc></url>
   <url><loc>https://ringsideradar.com/show/flex-wrestling-2026-12-26</loc></url>
   <url><loc>https://ringsideradar.com/show/iwr-2026-12-26</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2026-12-26</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2026-12-26</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2026-12-26</loc></url>
   <url><loc>https://ringsideradar.com/show/rwe-2026-12-26</loc></url>
@@ -1737,14 +1783,17 @@
   <url><loc>https://ringsideradar.com/show/rmp-2026-12-31</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2026-12-31</loc></url>
   <url><loc>https://ringsideradar.com/show/wwa4-2026-12-31</loc></url>
-  <url><loc>https://ringsideradar.com/show/aew-2027-01-01</loc></url>
+  <url><loc>https://ringsideradar.com/show/aew-2027-01-01-college-park-ga</loc></url>
+  <url><loc>https://ringsideradar.com/show/aew-2027-01-01-atlanta-ga</loc></url>
   <url><loc>https://ringsideradar.com/show/explosive-pro-2027-01-01</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-01-01</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-01-01</loc></url>
   <url><loc>https://ringsideradar.com/show/southern-f-2027-01-01</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-01-01</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2027-01-01</loc></url>
-  <url><loc>https://ringsideradar.com/show/aew-2027-01-02</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-01</loc></url>
+  <url><loc>https://ringsideradar.com/show/aew-2027-01-02-college-park-ga</loc></url>
+  <url><loc>https://ringsideradar.com/show/aew-2027-01-02-atlanta-ga</loc></url>
   <url><loc>https://ringsideradar.com/show/hub-city-wrestling-2027-01-02</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2027-01-02</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2027-01-02</loc></url>
@@ -1754,6 +1803,7 @@
   <url><loc>https://ringsideradar.com/show/sicw-2027-01-03</loc></url>
   <url><loc>https://ringsideradar.com/show/njpw-2027-01-04</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2027-01-04</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-04</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2027-01-04</loc></url>
   <url><loc>https://ringsideradar.com/show/iwa-unlimited-2027-01-05</loc></url>
   <url><loc>https://ringsideradar.com/show/nxt-2027-01-05</loc></url>
@@ -1771,17 +1821,25 @@
   <url><loc>https://ringsideradar.com/show/southern-f-2027-01-08</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-01-08</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2027-01-08</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-08</loc></url>
   <url><loc>https://ringsideradar.com/show/aew-2027-01-09</loc></url>
+  <url><loc>https://ringsideradar.com/show/aow-2027-01-09</loc></url>
+  <url><loc>https://ringsideradar.com/show/battleground-wrest-2027-01-09</loc></url>
+  <url><loc>https://ringsideradar.com/show/gcw-2-2027-01-09</loc></url>
   <url><loc>https://ringsideradar.com/show/kentucky-cw-2027-01-09</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-01-09</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2027-01-09</loc></url>
   <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-01-09</loc></url>
   <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-01-09</loc></url>
+  <url><loc>https://ringsideradar.com/show/the-establishment-2027-01-09</loc></url>
+  <url><loc>https://ringsideradar.com/show/uwe-2027-01-09</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-01-10</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2027-01-11</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-11</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2027-01-11</loc></url>
   <url><loc>https://ringsideradar.com/show/iwa-unlimited-2027-01-12</loc></url>
   <url><loc>https://ringsideradar.com/show/nxt-2027-01-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/aew-2027-01-13</loc></url>
   <url><loc>https://ringsideradar.com/show/880-wrestling-2027-01-14</loc></url>
   <url><loc>https://ringsideradar.com/show/ovw-2027-01-14</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2027-01-14</loc></url>
@@ -1792,16 +1850,22 @@
   <url><loc>https://ringsideradar.com/show/southern-f-2027-01-15</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-01-15</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2027-01-15</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-15</loc></url>
   <url><loc>https://ringsideradar.com/show/ghe-wrestling-2027-01-16</loc></url>
   <url><loc>https://ringsideradar.com/show/grit-city-cw-2027-01-16</loc></url>
+  <url><loc>https://ringsideradar.com/show/high-ground-pro-wr-2027-01-16</loc></url>
+  <url><loc>https://ringsideradar.com/show/hwf-2027-01-16</loc></url>
   <url><loc>https://ringsideradar.com/show/iron-heart-pro-2027-01-16</loc></url>
   <url><loc>https://ringsideradar.com/show/kcxw-2027-01-16</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2027-01-16</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2027-01-16</loc></url>
   <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-01-16</loc></url>
   <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-01-16</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-16</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-01-17</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-17</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2027-01-18</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-18</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2027-01-18</loc></url>
   <url><loc>https://ringsideradar.com/show/iwa-unlimited-2027-01-19</loc></url>
   <url><loc>https://ringsideradar.com/show/nxt-2027-01-19</loc></url>
@@ -1819,14 +1883,18 @@
   <url><loc>https://ringsideradar.com/show/southern-f-2027-01-22</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-01-22</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2027-01-22</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-22</loc></url>
   <url><loc>https://ringsideradar.com/show/aiwf-mid-atlantic-2027-01-23</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-01-23</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2027-01-23</loc></url>
   <url><loc>https://ringsideradar.com/show/pwsymphony-2027-01-23</loc></url>
   <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-01-23</loc></url>
   <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-01-23</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-23</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-01-24</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-24</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2027-01-25</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-25</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2027-01-25</loc></url>
   <url><loc>https://ringsideradar.com/show/iwa-unlimited-2027-01-26</loc></url>
   <url><loc>https://ringsideradar.com/show/nxt-2027-01-26</loc></url>
@@ -1835,19 +1903,26 @@
   <url><loc>https://ringsideradar.com/show/wopen-2027-01-28</loc></url>
   <url><loc>https://ringsideradar.com/show/wwa4-2027-01-28</loc></url>
   <url><loc>https://ringsideradar.com/show/explosive-pro-2027-01-29</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-01-29</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-01-29</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-01-29</loc></url>
   <url><loc>https://ringsideradar.com/show/southern-f-2027-01-29</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-01-29</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2027-01-29</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-29</loc></url>
+  <url><loc>https://ringsideradar.com/show/asylum-pro-2027-01-30</loc></url>
   <url><loc>https://ringsideradar.com/show/fwe-2027-01-30-fuquay-varina-nc</loc></url>
   <url><loc>https://ringsideradar.com/show/fwe-2027-01-30-fuquay-varina-nc-2</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-01-30</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-01-30</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2027-01-30</loc></url>
   <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-01-30</loc></url>
   <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-01-30</loc></url>
+  <url><loc>https://ringsideradar.com/show/victory-championsh-2027-01-30</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-01-30</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-01-31</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2027-02-01</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-02-01</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2027-02-01</loc></url>
   <url><loc>https://ringsideradar.com/show/iwa-unlimited-2027-02-02</loc></url>
   <url><loc>https://ringsideradar.com/show/nxt-2027-02-02</loc></url>
@@ -1872,6 +1947,7 @@
   <url><loc>https://ringsideradar.com/show/american-pro-2027-02-07</loc></url>
   <url><loc>https://ringsideradar.com/show/sicw-2027-02-07</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2027-02-08</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-02-08</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2027-02-08</loc></url>
   <url><loc>https://ringsideradar.com/show/iwa-unlimited-2027-02-09</loc></url>
   <url><loc>https://ringsideradar.com/show/nxt-2027-02-09</loc></url>
@@ -1887,128 +1963,255 @@
   <url><loc>https://ringsideradar.com/show/southern-f-2027-02-12</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-02-12</loc></url>
   <url><loc>https://ringsideradar.com/show/squared-circle-act-2027-02-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-02-12</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-02-13</loc></url>
   <url><loc>https://ringsideradar.com/show/premier-pro-2027-02-13</loc></url>
   <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-02-13</loc></url>
   <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-02-13</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-02-14</loc></url>
   <url><loc>https://ringsideradar.com/show/wopen-2027-02-15</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-02-15</loc></url>
   <url><loc>https://ringsideradar.com/show/wwn-2027-02-15</loc></url>
+  <url><loc>https://ringsideradar.com/show/nxt-2027-02-16</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-02-18</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-02-18</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2027-02-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-02-19</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-02-19</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-02-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/prospect-pro-wrest-2027-02-19</loc></url>
   <url><loc>https://ringsideradar.com/show/resolute-wrestling-2027-02-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-02-19</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-02-19</loc></url>
   <url><loc>https://ringsideradar.com/show/aiwf-mid-atlantic-2027-02-20</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-02-20</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2027-02-20</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-02-20</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-02-20</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-02-21</loc></url>
+  <url><loc>https://ringsideradar.com/show/buckeye-championsh-2027-02-21</loc></url>
+  <url><loc>https://ringsideradar.com/show/mid-south-wrestlin-2027-02-21</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-02-22</loc></url>
+  <url><loc>https://ringsideradar.com/show/wwe-2027-02-22</loc></url>
+  <url><loc>https://ringsideradar.com/show/nxt-2027-02-23</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-02-25</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-02-25</loc></url>
   <url><loc>https://ringsideradar.com/show/produce-2027-02-25</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-02-26</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-02-26</loc></url>
   <url><loc>https://ringsideradar.com/show/platinumcw-2027-02-26</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-02-26</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-02-26</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-02-26</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-02-27</loc></url>
   <url><loc>https://ringsideradar.com/show/iron-heart-pro-2027-02-27</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-02-27</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-02-27</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-02-27</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-02-28</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-02-28</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-03-01</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-03-04</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-03-04</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2027-03-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-03-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-03-05</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-03-05</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-03-05</loc></url>
   <url><loc>https://ringsideradar.com/show/pwsymphony-2027-03-05</loc></url>
   <url><loc>https://ringsideradar.com/show/resolute-wrestling-2027-03-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-03-05</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-03-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-03-06</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-03-06</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2027-03-06</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-03-06</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-03-06</loc></url>
+  <url><loc>https://ringsideradar.com/show/world-classic-big-2027-03-06</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-03-07</loc></url>
   <url><loc>https://ringsideradar.com/show/sicw-2027-03-07</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-03-08</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-03-11</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-03-11</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-03-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-03-12</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-03-12</loc></url>
   <url><loc>https://ringsideradar.com/show/platinumcw-2027-03-12</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-03-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-03-12</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-03-12</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-03-13</loc></url>
   <url><loc>https://ringsideradar.com/show/iron-heart-pro-2027-03-13</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-03-13</loc></url>
+  <url><loc>https://ringsideradar.com/show/pros-of-wrestling-2027-03-13</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-03-13</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-03-13</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-03-14</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-03-15</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-03-18</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-03-18</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2027-03-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-03-19</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-03-19</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-03-19</loc></url>
   <url><loc>https://ringsideradar.com/show/resolute-wrestling-2027-03-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-03-19</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-03-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/spot-monkey-2027-03-19</loc></url>
   <url><loc>https://ringsideradar.com/show/aiwf-mid-atlantic-2027-03-20</loc></url>
+  <url><loc>https://ringsideradar.com/show/battleground-wrest-2027-03-20</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-03-20</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-03-20</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2027-03-20</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-03-20</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-03-20</loc></url>
   <url><loc>https://ringsideradar.com/show/aiwf-mid-atlantic-2027-03-21</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-03-21</loc></url>
+  <url><loc>https://ringsideradar.com/show/mcw-2027-03-21</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-03-22</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-03-25</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-03-25</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-03-26</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-03-26</loc></url>
   <url><loc>https://ringsideradar.com/show/platinumcw-2027-03-26</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-03-26</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-03-26</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-03-26</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-03-27</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-03-27</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-03-28</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-03-29</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-04-01</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-04-01</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2027-04-02</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-04-02</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-04-02</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-04-02</loc></url>
   <url><loc>https://ringsideradar.com/show/resolute-wrestling-2027-04-02</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-04-02</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-04-02</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-04-03</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-04-03</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2027-04-03</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-04-03</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-04-03</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-04-04</loc></url>
   <url><loc>https://ringsideradar.com/show/sicw-2027-04-04</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-04-05</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-04-08</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-04-08</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-04-09</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-04-09</loc></url>
   <url><loc>https://ringsideradar.com/show/platinumcw-2027-04-09</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-04-09</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-04-09</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-04-09</loc></url>
   <url><loc>https://ringsideradar.com/show/pwsymphony-2027-04-10</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-04-10</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-04-10</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-04-11</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-04-12</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-04-15</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-04-15</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2027-04-16</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-04-16</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-04-16</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-04-16</loc></url>
   <url><loc>https://ringsideradar.com/show/resolute-wrestling-2027-04-16</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-04-16</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-04-16</loc></url>
+  <url><loc>https://ringsideradar.com/show/battleground-wrest-2027-04-17</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-04-17</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-04-17</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2027-04-17</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-04-17</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-04-17</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-04-18</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-04-19</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-04-22</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-04-22</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-04-23</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-04-23</loc></url>
   <url><loc>https://ringsideradar.com/show/platinumcw-2027-04-23</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-04-23</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-04-23</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-04-23</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-04-24</loc></url>
   <url><loc>https://ringsideradar.com/show/iron-heart-pro-2027-04-24</loc></url>
   <url><loc>https://ringsideradar.com/show/magnum-wrestling-2027-04-24</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-04-24</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-04-24</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-04-25</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-04-26</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-04-29</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-04-29</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2027-04-30</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-04-30</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-04-30</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-04-30</loc></url>
   <url><loc>https://ringsideradar.com/show/resolute-wrestling-2027-04-30</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-04-30</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-04-30</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-05-01</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-05-01</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-05-01</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-05-03</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-05-06</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-05-06</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-05-07</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-05-07</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-05-07</loc></url>
   <url><loc>https://ringsideradar.com/show/pwsymphony-2027-05-07</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-05-07</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-05-07</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-05-08</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-05-08</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-05-08</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-05-09</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-05-10</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-05-13</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-05-13</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2027-05-14</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-05-14</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-05-14</loc></url>
   <url><loc>https://ringsideradar.com/show/platinumcw-2027-05-14</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-05-14</loc></url>
   <url><loc>https://ringsideradar.com/show/resolute-wrestling-2027-05-14</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-05-14</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-05-14</loc></url>
   <url><loc>https://ringsideradar.com/show/outta-control-2027-05-15</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-05-15</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-05-15</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-05-16</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-05-17</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-05-20</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-05-20</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-05-21</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-05-21</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-05-21</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-05-21</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-05-21</loc></url>
   <url><loc>https://ringsideradar.com/show/iron-heart-pro-2027-05-22</loc></url>
   <url><loc>https://ringsideradar.com/show/renegade-championship-wr-2027-05-22</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-05-22</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-05-22</loc></url>
   <url><loc>https://ringsideradar.com/show/american-pro-2027-05-23</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-05-24</loc></url>
+  <url><loc>https://ringsideradar.com/show/880-wrestling-2027-05-27</loc></url>
+  <url><loc>https://ringsideradar.com/show/ovw-2027-05-27</loc></url>
   <url><loc>https://ringsideradar.com/show/apw-2027-05-28</loc></url>
+  <url><loc>https://ringsideradar.com/show/explosive-pro-2027-05-28</loc></url>
   <url><loc>https://ringsideradar.com/show/millenium-pro-wres-2027-05-28</loc></url>
   <url><loc>https://ringsideradar.com/show/platinumcw-2027-05-28</loc></url>
   <url><loc>https://ringsideradar.com/show/prosouth-wrestling-2027-05-28</loc></url>
   <url><loc>https://ringsideradar.com/show/pwsymphony-2027-05-28</loc></url>
   <url><loc>https://ringsideradar.com/show/resolute-wrestling-2027-05-28</loc></url>
+  <url><loc>https://ringsideradar.com/show/southern-f-2027-05-28</loc></url>
   <url><loc>https://ringsideradar.com/show/spo-2027-05-28</loc></url>
+  <url><loc>https://ringsideradar.com/show/outta-control-2027-05-29</loc></url>
+  <url><loc>https://ringsideradar.com/show/supreme-wrestling-2027-05-29</loc></url>
+  <url><loc>https://ringsideradar.com/show/tennessee-all-pro-2027-05-29</loc></url>
+  <url><loc>https://ringsideradar.com/show/wopen-2027-05-31</loc></url>
   <url><loc>https://ringsideradar.com/show/gcw-2-2027-06-05</loc></url>
   <url><loc>https://ringsideradar.com/show/iron-heart-pro-2027-06-26</loc></url>
   <url><loc>https://ringsideradar.com/show/pwsymphony-2027-07-09</loc></url>
