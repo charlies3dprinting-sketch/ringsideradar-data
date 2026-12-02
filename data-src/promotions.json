@@ -396,7 +396,7 @@
   {"id":"super-star-wrestli","name":"Super Star Wrestling","short":"Super Star Wrestli","tier":1,"country":"USA","area":"Pennsylvania","cities":["newville-pa"],"viewership":1,"attendance":3,"watch":[],"website":"https://www.facebook.com/sswrestling"},
   {"id":"rhodes-wrestling-a","name":"Rhodes Wrestling Association","short":"Rhodes Wrestling A","tier":1,"country":"USA","area":"Texas","cities":["cedar-park-tx"],"viewership":1,"attendance":3,"watch":[],"website":"https://instagram.com/rhodeswrestlingassociation"},
   {"id":"uswo","name":"USWO","short":"USWO","tier":1,"country":"USA","area":"Tennessee","cities":["nashville-tn"],"viewership":1,"attendance":3,"watch":[]},
-  {"id":"pro-wrestling-now","name":"Pro Wrestling Now","short":"Pro Wrestling Now","tier":1,"country":"USA","area":"Illinois","cities":["greenview-il"],"viewership":1,"attendance":3,"watch":[],"website":"https://bit.ly/NOWIL"},
+  {"id":"pro-wrestling-now","name":"Pro Wrestling Now","short":"Pro Wrestling Now","tier":1,"country":"USA","area":"Illinois","cities":["greenview-il","petersburg-il"],"viewership":1,"attendance":3,"watch":[],"website":"https://bit.ly/NOWIL"},
   {"id":"sos-pro-wrestling","name":"SOS Pro Wrestling","short":"SOS Pro Wrestling","tier":1,"country":"USA","area":"Washington","cities":["tacoma-wa"],"viewership":1,"attendance":3,"watch":[]},
   {"id":"rpw-2","name":"RPW","short":"RPW","tier":1,"country":"USA","area":"Washington","cities":["richland-wa"],"viewership":1,"attendance":3,"watch":[]},
   {"id":"wtw","name":"Wow That's Wrestling","short":"WTW","tier":1,"country":"USA","area":"Pennsylvania","cities":["summit-hill-pa"],"viewership":1,"attendance":3,"watch":[],"website":"https://www.instagram.com/wtwwowthatswrestling"},

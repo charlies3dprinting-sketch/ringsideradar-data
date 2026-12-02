@@ -1,42 +1,5 @@
 [
  {
-  "promotion": "iwa-unlimited",
-  "name": "IWA Unlimited-Wrestling",
-  "date": "2026-12-01",
-  "time": "7:00 PM",
-  "city": "noble-il",
-  "venue": "137 West South Ave",
-  "lat": 38.6975,
-  "lng": -88.2237,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
- },
- {
-  "promotion": "nxt",
-  "name": "NXT (weekly TV)",
-  "date": "2026-12-01",
-  "time": "8:00 PM",
-  "city": "orl",
-  "venue": "WWE Performance Center",
-  "lat": 28.5383,
-  "lng": -81.3792,
-  "approx": true,
-  "note": "Weekly Tuesday NXT on The CW. Usually at the Performance Center; NXT sometimes goes on the road, so check WWE.com.",
-  "source": "https://en.wikipedia.org/wiki/WWE_NXT"
- },
- {
-  "promotion": "spartan-pro",
-  "name": "Spartan Pro Wrestling",
-  "date": "2026-12-01",
-  "time": "8:00 PM",
-  "city": "rainbow-city-al",
-  "venue": "Gadsden Mall, 1001 Rainbow DR",
-  "lat": 33.9548,
-  "lng": -86.0419,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
- },
- {
   "promotion": "aew",
   "name": "Dynamite: Laredo",
   "date": "2026-12-02",
@@ -7343,6 +7306,18 @@
   "lng": -90.9751,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
+ },
+ {
+  "promotion": "pro-wrestling-now",
+  "name": "PWN presents the Veterans Memorial Cup 3",
+  "date": "2027-04-17",
+  "time": "6:30 PM",
+  "city": "petersburg-il",
+  "venue": "Petersburg Fire Dept., 302 E. Taylor Street",
+  "lat": 40.0117,
+  "lng": -89.8482,
+  "approx": true,
+  "source": "email from prowrestlingnow6060@gmail.com 2026-12-02"
  },
  {
   "promotion": "renegade-championship-wr",
