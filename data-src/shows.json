@@ -1,17 +1,5 @@
 [
  {
-  "promotion": "aew",
-  "name": "Dynamite: Laredo",
-  "date": "2026-12-02",
-  "time": "6:30 PM",
-  "city": "laredo-tx",
-  "venue": "Sames Auto Arena",
-  "lat": 27.5064,
-  "lng": -99.5075,
-  "approx": true,
-  "source": "https://www.allelitewrestling.com/aew-events"
- },
- {
   "promotion": "880-wrestling",
   "name": "880",
   "date": "2026-12-03",
@@ -664,6 +652,18 @@
   "approx": true,
   "ticketUrl": "https://www.eventbrite.com/e/puppet-wars-silent-night-broken-strings-tickets-2001886947750",
   "source": "https://www.indydependent.com/full-list-of-events"
+ },
+ {
+  "promotion": "pure-pro-wrestling",
+  "name": "Pure Pro Wrestling",
+  "date": "2026-12-05",
+  "time": "TBA",
+  "city": "pelham-nc",
+  "venue": "Venue TBA",
+  "lat": 36.5057,
+  "lng": -79.4728,
+  "approx": true,
+  "source": "email from pureprowrestling@gmail.com 2026-12-03"
  },
  {
   "promotion": "pwepic",
@@ -1494,6 +1494,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
  },
  {
+  "promotion": "pure-pro-wrestling",
+  "name": "Pure Pro Wrestling",
+  "date": "2026-12-12",
+  "time": "TBA",
+  "city": "roanoke-va",
+  "venue": "Venue TBA",
+  "lat": 37.271,
+  "lng": -79.9414,
+  "approx": true,
+  "source": "email from pureprowrestling@gmail.com 2026-12-03"
+ },
+ {
   "promotion": "pwd",
   "name": "Pro Wrestling Domination",
   "date": "2026-12-12",
@@ -2281,6 +2293,19 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
  },
  {
+  "promotion": "island-pro-wrestling",
+  "name": "Snow Mercy: Season 2",
+  "date": "2026-12-19",
+  "time": "TBA",
+  "city": "summerside-pe",
+  "venue": "Credit Union Place",
+  "lat": 46.3934,
+  "lng": -63.7902,
+  "approx": true,
+  "ticketUrl": "https://www.islandprowrestling.com/event-details/ipwsnowmercy-season-2",
+  "source": "email from islandprowrestling902@gmail.com (Justin Somers, owner) 2026-12-02"
+ },
+ {
   "promotion": "mid-states",
   "name": "Mid-States Wrestling",
   "date": "2026-12-19",
@@ -2325,6 +2350,18 @@
   "lng": -72.6651,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-639"
+ },
+ {
+  "promotion": "pure-pro-wrestling",
+  "name": "Pure Pro Wrestling",
+  "date": "2026-12-19",
+  "time": "TBA",
+  "city": "montvale-va",
+  "venue": "Venue TBA",
+  "lat": 37.3826,
+  "lng": -79.7314,
+  "approx": true,
+  "source": "email from pureprowrestling@gmail.com 2026-12-03"
  },
  {
   "promotion": "pwl",

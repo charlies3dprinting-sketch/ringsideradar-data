@@ -10194,5 +10194,17 @@
   "lat": 33.9548,
   "lng": -86.0419,
   "featuring": []
+ },
+ {
+  "id": "aew-2026-12-02",
+  "promotion": "aew",
+  "name": "Dynamite: Laredo",
+  "date": "2026-12-02",
+  "time": "6:30 PM",
+  "city": "laredo-tx",
+  "venue": "Sames Auto Arena",
+  "lat": 27.5064,
+  "lng": -99.5075,
+  "featuring": []
  }
 ]
