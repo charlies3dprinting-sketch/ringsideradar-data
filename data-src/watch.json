@@ -1362,6 +1362,28 @@
    "access": "ppv",
    "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
    "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "ipw-snow-mercy-2-2026",
+   "promotion": "island-pro-wrestling",
+   "name": "IPW: Snow Mercy: Season 2",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "tz": "America/New_York",
+   "where": [
+    "YouTube"
+   ],
+   "access": "free",
+   "url": "https://www.youtube.com/live/dw3IZy9XUJc",
+   "links": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/live/dw3IZy9XUJc"
+    }
+   ],
+   "venue": "Credit Union Place, Summerside, PE",
+   "note": "Main card streams live and free on IPW's YouTube. Bell 4:30 PM Atlantic. Tap Notify me on the watch page for a reminder.",
+   "source": "email from islandprowrestling902@gmail.com (Justin Somers, owner) 2026-12-05"
   }
  ],
  "changes": [
