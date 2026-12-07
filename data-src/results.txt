@@ -455,3 +455,46 @@
 2026-11-21|beyond|Kylon King|23 Hazard|-
 2026-11-27|wwe|Chelsea Green|Blake Monroe|-
 2026-11-28|wwe|Liv Morgan|Becky Lynch|wwe-ww
+2026-11-30|wwe|Chad Gable|Big Cass|-
+2026-11-30|wwe|Iyo Sky|Sol Ruca|wwe-wic
+2026-12-01|nxt|Dion Lennox|Daga, Lexis King|-
+2026-12-01|nxt|Thea Hail|Nikkita Lyons|-
+2026-12-01|nxt|Saquon Shugars|Sean Legacy|-
+2026-12-02|aew|Tommaso Ciampa|Jon Moxley|-
+2026-12-02|aew|Brody King|Jay White|-
+2026-12-02|aew|Hangman Adam Page|Konosuke Takeshita|-
+2026-12-02|aew|Orange Cassidy|Nick Wayne|-
+2026-12-02|aew|Kyle Fletcher|Místico, Mark Davis|-
+2026-12-02|aew|Mercedes Moné|Marina Shafir|aew-women
+2026-12-02|aew|Queen Aminata|Billie Starkz|aew-tbs
+2026-12-03|revolver|Troy Parker|Kristian Robinson|-
+2026-12-03|revolver|Billie Starkz|Yuki Kamifuku|-
+2026-12-03|revolver|Gringo Loco|Alan Angels|-
+2026-12-03|revolver|Alan Angels|Gringo Loco|-
+2026-12-03|revolver|Damian Chambers|Nathan Davis|-
+2026-12-03|revolver|Trey Miguel|Damian Chambers|revolver-world
+2026-12-03|wopen|Shannon Levangie|Nat Castle|-
+2026-12-03|wopen|Bobby Casale|Nick Robles|-
+2026-12-03|wopen|Stan Michael|Omar La Casa|-
+2026-12-03|wopen|Danny Miles|Buck Sawin|-
+2026-12-03|wopen|TJ Crawford|Brett Mettro|-
+2026-12-03|wopen|Brad Hollister|Victor Chase|-
+2026-12-03|wopen|Myles Hawkins|Rain Conway|-
+2026-12-04|wwe|Jacy Jayne|Tatum Paxley|wwe-wus
+2026-12-04|wwe|Rey Fénix|Damian Priest|-
+2026-12-04|roh|Bishop Kaun|Soleil|-
+2026-12-04|roh|Preston Vance|Mansoor|-
+2026-12-04|roh|Adam Priest|Action Andretti, ELP|roh-tv
+2026-12-04|roh|Deonna Purrazzo|Emi Sakura|roh-wpure
+2026-12-04|roh|Lee Moriarty|Wheeler Yuta|roh-pure
+2026-12-04|roh|Mina Shirakawa|Zayda Steel|roh-wtv
+2026-12-04|roh|Athena|Hyan|roh-women
+2026-12-04|roh|Mark Davis|Bandido, Hechicero, Matt Sydal, Marcus Mathers, The Beast Mortos|roh-world
+2026-12-04|defy|Cody Chhun|Guillermo Rosas|-
+2026-12-04|defy|Travis Williams|Tyler Breeze|-
+2026-12-04|defy|Bryan Keith|Alan Angels|-
+2026-12-04|defy|Cody Chhun|Bryan Keith|-
+2026-12-06|etu|Lili Ruiz|Rachel Armstrong|-
+2026-12-06|etu|J Boujii|Charles Mason|-
+2026-12-06|etu|Janai Kai|Leah Night|-
+2026-12-06|etu|Alec Price|Ikuro Kwon|-

@@ -1,6 +1,6 @@
 {
  "_help": "Watch tab. series = weekly shows (day 0=Sun..6=Sat, time in tz, access free|sub|ppv). specials = one-off PLEs/PPVs/streaming specials. changes = date-specific moves or pre-emptions for a series (off: true, or to: new date / time). Only list what a source confirms. Times are local to tz. platforms = streaming services indie promotions use (from promotions.json `watch`): access free|sub, null = not a stream. Every upcoming indie show (tier 1-3) whose promotion lists one of these is added to specials automatically for the next indieDays days, sorted by date, majors first.",
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "platforms": {
   "IWTV": {
    "access": "sub",
@@ -1384,6 +1384,140 @@
    "venue": "Credit Union Place, Summerside, PE",
    "note": "Main card streams live and free on IPW's YouTube. Bell 4:30 PM Atlantic. Tap Notify me on the watch page for a reminder.",
    "source": "email from islandprowrestling902@gmail.com (Justin Somers, owner) 2026-12-05"
+  },
+  {
+   "id": "nxt-tlc-2026",
+   "promotion": "nxt",
+   "name": "NXT TLC",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "tz": "America/New_York",
+   "where": [
+    "The CW"
+   ],
+   "access": "free",
+   "venue": "WWE Performance Center, Orlando, FL",
+   "note": "Netflix outside the US.",
+   "source": "https://www.fightful.com/events/nxt-tlc-2026/"
+  },
+  {
+   "id": "tna-genesis-2027",
+   "promotion": "tna",
+   "name": "TNA Genesis",
+   "date": "2027-02-04",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "TNA+",
+    "AMC",
+    "AMC+",
+    "PPV"
+   ],
+   "access": "ppv",
+   "venue": "Curtis Culwell Center, Garland, TX",
+   "note": "First hour on TNA+; 9-11 PM ET live on AMC/AMC+; full show on TNA+ (VIP) and PPV.",
+   "source": "https://tnawrestling.com/news/tna-wrestling-kicks-off-its-25th-year-celebration-in-texas-with-major-live-events-including-genesis-airing-on-amc"
+  },
+  {
+   "id": "aew-dynasty-2027",
+   "promotion": "aew",
+   "name": "AEW Dynasty",
+   "date": "2027-02-07",
+   "tz": "America/New_York",
+   "where": [
+    "HBO Max",
+    "Amazon Prime",
+    "PPV"
+   ],
+   "access": "ppv",
+   "venue": "M&S Bank Arena, Liverpool, UK",
+   "source": "https://www.fightful.com/?p=325591"
+  },
+  {
+   "id": "aew-revolution-2027",
+   "promotion": "aew",
+   "name": "AEW Revolution",
+   "date": "2027-04-10",
+   "tz": "America/New_York",
+   "where": [
+    "MyAEW",
+    "HBO Max",
+    "Amazon Prime",
+    "PPV"
+   ],
+   "access": "ppv",
+   "venue": "SoFi Stadium, Los Angeles, CA",
+   "source": "https://www.fightful.com/?p=341942"
+  },
+  {
+   "id": "triller-gcw-2026-12-19",
+   "promotion": "gcw",
+   "name": "GCW: Highest in the Room 5",
+   "date": "2026-12-19",
+   "time": "23:00",
+   "tz": "America/New_York",
+   "where": [
+    "TrillerTV+"
+   ],
+   "access": "sub",
+   "note": "8:00 PM PT in Los Angeles.",
+   "source": "https://www.trillertv.com/watch/gcw-highest-in-the-room-5/2pldp/"
+  },
+  {
+   "id": "iwtv-nywc-2026-12-19",
+   "promotion": "nywc",
+   "name": "NYWC: Borrowed Time",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-ntpw-2026-12-25",
+   "promotion": "ntpw",
+   "name": "New Texas Pro: Live Christmas Special",
+   "date": "2026-12-25",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-beyond-2027-01-01",
+   "promotion": "beyond",
+   "name": "Allie Katch presents Marry The Afternoon",
+   "date": "2027-01-01",
+   "time": "12:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-bst-2027-01-01",
+   "promotion": "bst",
+   "name": "BST Wrestling: To Infinity And Beyond",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
   }
  ],
  "changes": [

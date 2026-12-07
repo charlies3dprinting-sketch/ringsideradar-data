@@ -35,7 +35,7 @@ aew-world	MJF	2025-12-27	2026-04-15
 aew-world	Darby Allin	2026-04-15	2026-05-24
 aew-world	MJF	2026-05-24	2026-07-08
 aew-world	Kenny Omega	2026-07-08	2026-08-30
-aew-world	Will Ospreay	2026-08-30
+aew-world	Will Ospreay	2026-08-30	2026-12-02	vacated (injury)
 aew-women	Kris Statlander	2025-11-22	2026-03-15
 aew-women	Thekla	2026-03-15	2026-07-26
 aew-women	Willow Nightingale	2026-07-26	2026-08-30
@@ -50,11 +50,11 @@ aew-tbs	Persephone	2026-08-30	2026-10-28
 aew-cont	Jon Moxley	2025-12-27
 aew-natl	Mark Davis	2026-05-15	2026-07-26	asof
 aew-natl	Andrade El Ídolo	2026-07-26	2026-11-07
-roh-world	Bandido	2025-04-06
+roh-world	Bandido	2025-04-06	2026-12-04
 roh-women	Athena	2022-12-10
-roh-tv	Action Andretti	2026-08-21
+roh-tv	Action Andretti	2026-08-21	2026-12-04
 roh-pure	Lee Moriarty	2024-07-26
-roh-wtv	Red Velvet	2025-12-05
+roh-wtv	Red Velvet	2025-12-05	2026-12-04	vacated
 roh-wpure	Deonna Purrazzo	2025-12-05
 tna-world	Mike Santana	2025-10-12	2026-06-28	asof
 tna-world	Nic Nemeth	2026-06-28	2026-10-11
@@ -137,3 +137,7 @@ aew-trios	Swerve Strickland & The New Level: Swerve Strickland + Kofi + Austin C
 aew-wtag	Wrathlander: Kris Statlander + Harley Cameron	2026-11-14	
 aew-natl	Ilja Dragunov	2026-11-14	
 wwe-wtag	Alexa Bliss & Tatum Paxley: Alexa Bliss + Tatum Paxley	2026-11-27	
+roh-world	Mark Davis	2026-12-04
+roh-tv	Adam Priest	2026-12-04
+roh-wtv	Mina Shirakawa	2026-12-04
+revolver-world	Trey Miguel	2026-12-03
