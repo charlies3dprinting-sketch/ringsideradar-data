@@ -11202,5 +11202,41 @@
   "lat": 37.3059,
   "lng": -89.5182,
   "featuring": []
+ },
+ {
+  "id": "wopen-2026-12-07",
+  "promotion": "wopen",
+  "name": "Wrestling Open",
+  "date": "2026-12-07",
+  "time": "7:00 PM",
+  "city": "cranston-ri",
+  "venue": "Rhodes on the Pawtuxet, 60 Rhodes PL",
+  "lat": 41.76775,
+  "lng": -71.39364,
+  "featuring": []
+ },
+ {
+  "id": "wwe-2026-12-07",
+  "promotion": "wwe",
+  "name": "Monday Night Raw",
+  "date": "2026-12-07",
+  "time": "7:30 PM",
+  "city": "tol",
+  "venue": "Huntington Center",
+  "lat": 41.6506,
+  "lng": -83.53693,
+  "featuring": []
+ },
+ {
+  "id": "wwn-2026-12-07",
+  "promotion": "wwn",
+  "name": "World Wrestling Network",
+  "date": "2026-12-07",
+  "time": "7:00 PM",
+  "city": "clearwater-fl",
+  "venue": "OCC Road House, 10575 49th ST N",
+  "lat": 27.8684,
+  "lng": -82.7002,
+  "featuring": []
  }
 ]

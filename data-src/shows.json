@@ -1,40 +1,5 @@
 [
  {
-  "promotion": "wopen",
-  "name": "Wrestling Open",
-  "date": "2026-12-07",
-  "time": "7:00 PM",
-  "city": "cranston-ri",
-  "venue": "Rhodes on the Pawtuxet, 60 Rhodes PL",
-  "lat": 41.76775,
-  "lng": -71.39364,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
- },
- {
-  "promotion": "wwe",
-  "name": "Monday Night Raw",
-  "date": "2026-12-07",
-  "time": "7:30 PM",
-  "city": "tol",
-  "venue": "Huntington Center",
-  "lat": 41.6506,
-  "lng": -83.53693,
-  "ticketUrl": "https://www.wwe.com/events",
-  "note": "Live on Netflix.",
-  "source": "https://www.f4wonline.com/news/wwe/wwe-adds-eight-new-raw-smackdown-dates-to-2026-schedule/"
- },
- {
-  "promotion": "wwn",
-  "name": "World Wrestling Network",
-  "date": "2026-12-07",
-  "time": "7:00 PM",
-  "city": "clearwater-fl",
-  "venue": "OCC Road House, 10575 49th ST N",
-  "lat": 27.8684,
-  "lng": -82.7002,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
- },
- {
   "promotion": "iwa-unlimited",
   "name": "IWA Unlimited-Wrestling",
   "date": "2026-12-08",
