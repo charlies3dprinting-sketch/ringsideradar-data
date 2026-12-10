@@ -11238,5 +11238,65 @@
   "lat": 27.8684,
   "lng": -82.7002,
   "featuring": []
+ },
+ {
+  "id": "iwa-unlimited-2026-12-08",
+  "promotion": "iwa-unlimited",
+  "name": "IWA Unlimited-Wrestling",
+  "date": "2026-12-08",
+  "time": "7:00 PM",
+  "city": "noble-il",
+  "venue": "137 West South Ave",
+  "lat": 38.6975,
+  "lng": -88.2237,
+  "featuring": []
+ },
+ {
+  "id": "nxt-2026-12-08",
+  "promotion": "nxt",
+  "name": "NXT (weekly TV)",
+  "date": "2026-12-08",
+  "time": "8:00 PM",
+  "city": "orl",
+  "venue": "WWE Performance Center",
+  "lat": 28.5383,
+  "lng": -81.3792,
+  "featuring": []
+ },
+ {
+  "id": "spartan-pro-2026-12-08",
+  "promotion": "spartan-pro",
+  "name": "Spartan Pro Wrestling",
+  "date": "2026-12-08",
+  "time": "8:00 PM",
+  "city": "rainbow-city-al",
+  "venue": "Gadsden Mall, 1001 Rainbow DR",
+  "lat": 33.9548,
+  "lng": -86.0419,
+  "featuring": []
+ },
+ {
+  "id": "aew-2026-12-09",
+  "promotion": "aew",
+  "name": "Dynamite/Collision: Winter Is Coming",
+  "date": "2026-12-09",
+  "time": "6:30 PM",
+  "city": "monterrey-mexico",
+  "venue": "Arena Monterrey",
+  "lat": 25.6866,
+  "lng": -100.3161,
+  "featuring": []
+ },
+ {
+  "id": "wwe-2026-12-09",
+  "promotion": "wwe",
+  "name": "WWE Australia Live Tour",
+  "date": "2026-12-09",
+  "time": "TBA",
+  "city": "melbourne-australia",
+  "venue": "Rod Laver Arena",
+  "lat": -37.814,
+  "lng": 144.9633,
+  "featuring": []
  }
 ]
