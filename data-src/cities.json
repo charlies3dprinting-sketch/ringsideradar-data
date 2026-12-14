@@ -616,5 +616,6 @@
   {"id":"lubbock-tx","name":"Lubbock","state":"TX","lat":33.5779,"lng":-101.8552},
   {"id":"poughkeepsie-ny","name":"Poughkeepsie","state":"NY","lat":41.7004,"lng":-73.921},
   {"id":"glendale-az","name":"Glendale","state":"AZ","lat":33.5386,"lng":-112.186},
-  {"id":"west-point-ky","name":"West Point","state":"KY","lat":37.9995,"lng":-85.9433}
+  {"id":"west-point-ky","name":"West Point","state":"KY","lat":37.9995,"lng":-85.9433},
+  {"id":"glassboro-nj","name":"Glassboro","state":"NJ","lat":39.7029,"lng":-75.1118}
 ]
