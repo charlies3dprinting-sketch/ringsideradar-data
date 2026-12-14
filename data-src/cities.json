@@ -617,5 +617,10 @@
   {"id":"poughkeepsie-ny","name":"Poughkeepsie","state":"NY","lat":41.7004,"lng":-73.921},
   {"id":"glendale-az","name":"Glendale","state":"AZ","lat":33.5386,"lng":-112.186},
   {"id":"west-point-ky","name":"West Point","state":"KY","lat":37.9995,"lng":-85.9433},
-  {"id":"glassboro-nj","name":"Glassboro","state":"NJ","lat":39.7029,"lng":-75.1118}
+  {"id":"glassboro-nj","name":"Glassboro","state":"NJ","lat":39.7029,"lng":-75.1118},
+  {"id":"little-egg-harbor-nj","name":"Little Egg Harbor Township","state":"NJ","lat":39.596,"lng":-74.342},
+  {"id":"vineland-nj","name":"Vineland","state":"NJ","lat":39.4864,"lng":-75.026},
+  {"id":"freehold-nj","name":"Freehold","state":"NJ","lat":40.2601,"lng":-74.2738},
+  {"id":"brick-nj","name":"Brick","state":"NJ","lat":40.059,"lng":-74.111},
+  {"id":"ashford-ct","name":"Ashford","state":"CT","lat":41.8737,"lng":-72.1215}
 ]

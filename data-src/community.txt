@@ -70,3 +70,6 @@ island-pro-wrestling | email from islandprowrestling902@gmail.com (Justin Somers
 awl | Instagram bio @awl.wrestling + tickettailor.com/events/awl, 2026-12-08 | American Wrestling League | 'Next Event: January 9th, 2027 The Rumble at the Mill, Live in The Market At The Mill in Pickens, SC' -> added Jan 9 2027, 7 PM. check
 csw | email from centralstateswrestlinginfo@gmail.com (Ryan Greeness, owner), 2026-12-10 | Central States Wrestling | 'Absolutely add them!' -> add dates from cswwrestling.com events page. check
 dawg | email from dawg_unleashed@yahoo.com (Jaden Sherman), 2026-12-14 | DAWG | 'It has DAWG listed in Detroit, MI & not Glassboro, NJ' -> home city glassboro-nj, website dawgprowrestling.com. check
+tennessee-all-pro | email from tapwlive@gmail.com, 2026-12-14 | Tennessee All-Pro Wrestling | 'We run every Saturday man.' -> recurring rule Saturdays 7:30 PM, 5482 Manchester Hwy, Morrison TN. check
+planet-pro-wrestli | email from planetprowrestling@gmail.com (Chris Gallerani), 2026-12-14 | Planet Pro Wrestling | 'only one date solidified at the moment and it's July 17th at Brialee campground in Ashford, CT' -> added. check
+dawg | email from dawg_unleashed@yahoo.com (Jaden Sherman), 2026-12-14 | DAWG | 'add Little Egg Harbor Township, Vineland, Freehold & Brick, NJ for future locations' -> cities added. check
