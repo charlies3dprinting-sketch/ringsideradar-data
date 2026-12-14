@@ -599,5 +599,22 @@
   {"id":"kenosha-wi","name":"Kenosha","state":"WI","lat":42.5847,"lng":-87.8212},
   {"id":"union-grove-wi","name":"Union Grove","state":"WI","lat":42.6881,"lng":-88.0515},
   {"id":"richmond-va","name":"Richmond","state":"VA","lat":37.5538,"lng":-77.4603},
-  {"id":"garland-tx","name":"Garland","state":"TX","lat":32.9126,"lng":-96.6389}
+  {"id":"garland-tx","name":"Garland","state":"TX","lat":32.9126,"lng":-96.6389},
+  {"id":"red-bluff-ca","name":"Red Bluff","state":"CA","lat":40.1785,"lng":-122.2358},
+  {"id":"brea-ca","name":"Brea","state":"CA","lat":33.9167,"lng":-117.9001},
+  {"id":"covina-ca","name":"Covina","state":"CA","lat":34.09,"lng":-117.8903},
+  {"id":"chebanse-il","name":"Chebanse","state":"IL","lat":41.0031,"lng":-87.9081},
+  {"id":"cocoa-fl","name":"Cocoa","state":"FL","lat":28.3861,"lng":-80.742},
+  {"id":"fitzgerald-ga","name":"Fitzgerald","state":"GA","lat":31.7149,"lng":-83.2527},
+  {"id":"greenwood-sc","name":"Greenwood","state":"SC","lat":34.1954,"lng":-82.1618},
+  {"id":"lincolnton-nc","name":"Lincolnton","state":"NC","lat":35.4738,"lng":-81.2545},
+  {"id":"niagara-falls-ny","name":"Niagara Falls","state":"NY","lat":43.0945,"lng":-79.0567},
+  {"id":"denver-nc","name":"Denver","state":"NC","lat":35.5313,"lng":-81.0298},
+  {"id":"league-city-tx","name":"League City","state":"TX","lat":29.5074,"lng":-95.0949},
+  {"id":"beaumont-tx","name":"Beaumont","state":"TX","lat":30.0861,"lng":-94.1018},
+  {"id":"haltom-city-tx","name":"Haltom City","state":"TX","lat":32.7996,"lng":-97.2692},
+  {"id":"lubbock-tx","name":"Lubbock","state":"TX","lat":33.5779,"lng":-101.8552},
+  {"id":"poughkeepsie-ny","name":"Poughkeepsie","state":"NY","lat":41.7004,"lng":-73.921},
+  {"id":"glendale-az","name":"Glendale","state":"AZ","lat":33.5386,"lng":-112.186},
+  {"id":"west-point-ky","name":"West Point","state":"KY","lat":37.9995,"lng":-85.9433}
 ]

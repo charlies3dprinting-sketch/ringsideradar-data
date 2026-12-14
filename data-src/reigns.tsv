@@ -25,11 +25,11 @@ nxt-nxt	Tony D'Angelo	2026-04-04	2026-08-30
 nxt-nxt	Grayson Waller	2026-08-30
 nxt-women	Lola Vice	2026-04-04	2026-06-28
 nxt-women	Kendal Grey	2026-06-28	2026-08-30
-nxt-women	Kelani Jordan	2026-08-30
+nxt-women	Kelani Jordan	2026-08-30	2026-12-12
 nxt-na	Myles Borne	2026-04-04	2026-08-30
 nxt-na	Jackson Drake	2026-08-30
 nxt-wna	Tatum Paxley	2026-04-04	2026-06-09
-nxt-wna	Zaria	2026-06-09
+nxt-wna	Zaria	2026-06-09	2026-11-24
 aew-world	Samoa Joe	2025-11-22	2025-12-27
 aew-world	MJF	2025-12-27	2026-04-15
 aew-world	Darby Allin	2026-04-15	2026-05-24
@@ -97,7 +97,7 @@ wwe-tag-raw	The Vision: Bron Breakker + Austin Theory	2026-07-06	2026-11-07
 wwe-tag-sd	The MFTs: Tama Tonga + Talla Tonga	2026-08-14
 wwe-wtag	Brie Bella & Paige: Brie Bella + Paige	2026-04-18	2026-07-18
 wwe-wtag	Fatal Influence: Fallon Henley + Lainey Reid	2026-07-18	2026-10-09
-nxt-tag	The Vanity Project: Brad Baylor + Ricky Smokes	2026-08-30
+nxt-tag	The Vanity Project: Brad Baylor + Ricky Smokes	2026-08-30	2026-12-12
 aew-tag	Cage and Cope: Christian Cage + Adam Copeland	2026-05-24	2026-09-26
 aew-tag	The Young Bucks: Matt Jackson + Nick Jackson	2026-09-26
 aew-wtag	Divine Dominion: Megan Bayne + Lena Kross	2026-03-15	2026-08-30
@@ -106,7 +106,7 @@ aew-trios	Hangman Page & Brodido: Hangman Adam Page + Brody King + Bandido	2026-
 aew-trios	Swerve Strickland & The New Level: Swerve Strickland + Kofi + Austin Creed	2026-08-30	2026-10-17
 roh-tag	El Sky Team: Místico + Máscara Dorada	2026-06-26
 roh-6man	The Lethal Twist: Jay Lethal + Blake Christian + Lee Johnson	2026-08-21
-tna-tag	The Broken Hardys: Matt Hardy + Jeff Hardy	2026-06-28
+tna-tag	The Broken Hardys: Matt Hardy + Jeff Hardy	2026-06-28	2026-08-23
 tna-kotag	DemonXBunny: Rosemary + Allie	2026-06-28	2026-10-11
 aaa-tag	The Wagner Brothers: El Hijo de Dr. Wagner Jr. + Galeno	2026-09-13
 aaa-trios	Los Perros del Mal: Daga + Angel + Berto	2026-09-11
@@ -127,7 +127,7 @@ aew-trios	Hangman & Brodido: Hangman Adam Page + Bandido + Brody King	2026-10-17
 wwe-women	Chelsea Green	2026-10-23	2026-11-07	asof
 wwe-wtag	Michin & B-Fab: Michin + B-Fab	2026-10-23	2026-11-27
 aew-tbs	Queen Aminata	2026-10-28
-wwe-ic	Ethan Page	2026-11-02
+wwe-ic	Ethan Page	2026-11-02	2026-12-12
 wwe-tag-raw	Penta & Je'Von Evans: Penta + Je'Von Evans	2026-11-07
 wwe-women	Tiffany Stratton	2026-11-07
 aew-natl	Tommaso Ciampa	2026-11-07	2026-11-14
@@ -141,3 +141,8 @@ roh-world	Mark Davis	2026-12-04
 roh-tv	Adam Priest	2026-12-04
 roh-wtv	Mina Shirakawa	2026-12-04
 revolver-world	Trey Miguel	2026-12-03
+tna-tag	The Nemeths: Nic Nemeth + Ryan Nemeth	2026-08-23
+nxt-wna	Izzi Dame	2026-11-24
+wwe-ic	Chad Gable	2026-12-12
+nxt-women	Kendal Grey	2026-12-12
+nxt-tag	Ultranueva: Noam Dar + Romeo Moreno	2026-12-12

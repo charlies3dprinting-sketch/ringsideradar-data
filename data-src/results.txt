@@ -498,3 +498,39 @@
 2026-12-06|etu|J Boujii|Charles Mason|-
 2026-12-06|etu|Janai Kai|Leah Night|-
 2026-12-06|etu|Alec Price|Ikuro Kwon|-
+2026-12-07|wwe|Lyra Valkyria|Sol Ruca|-
+2026-12-07|wwe|Dominik Mysterio|LA Knight|-
+2026-12-08|nxt|Tony D'Angelo|Myles Borne|-
+2026-12-09|aew|Konosuke Takeshita|Jay White|-
+2026-12-09|aew|Andrade El Ídolo|Rocky Romero|-
+2026-12-09|aew|Bandido|Brody King|-
+2026-12-09|aew|Kevin Knight|Orange Cassidy|-
+2026-12-09|aew|Persephone|Johnnie Robbie|-
+2026-12-09|aew|Hangman Adam Page|Ricochet|-
+2026-12-10|wopen|Kylon King|AZ|-
+2026-12-10|wopen|Bobby Casale|Dustin Waller|-
+2026-12-10|wopen|Stan Michael|Kristian Robinson|-
+2026-12-10|wopen|TJ Crawford|Rain Conway|-
+2026-12-10|wopen|El Jhonny Santos|Aaron Ortiz|-
+2026-12-10|wopen|Layla Wilde|Haddy|-
+2026-12-10|wopen|Julio Cruz|Love Doug|-
+2026-12-10|wopen|Kylie Alexa|Allie Katch|-
+2026-12-10|tna|AJ Francis|Ricky Sosa|-
+2026-12-10|tna|Shotzi Blackheart|Kiera Hogan|-
+2026-12-10|tna|Nic Nemeth|Elijah|-
+2026-12-11|wwe|Paige|Blake Monroe|-
+2026-12-11|wwe|Cody Rhodes|Baron Corbin|-
+2026-12-12|wwe|Sami Zayn|Kevin Owens|wwe-wwe
+2026-12-12|wwe|Chad Gable|Ethan Page|wwe-ic
+2026-12-12|wwe|Finn Bálor|Gunther|-
+2026-12-12|wwe|Tiffany Stratton|Chelsea Green|wwe-women
+2026-12-12|nxt|Thea Hail|Chantel Monroe|-
+2026-12-12|nxt|Jackson Drake|Zilla Fatu|nxt-na
+2026-12-12|nxt|Izzi Dame|Kali Armstrong, Zaria, Wren Sinclair, Lizzy Rain|nxt-wna
+2026-12-12|nxt|Grayson Waller|Mason Rook|nxt-nxt
+2026-12-12|nxt|Kendal Grey|Kelani Jordan|nxt-women
+2026-12-12|gcw|SLADE|Mullet Man|-
+2026-12-12|gcw|Jeffrey John|Charles Mason|-
+2026-12-12|gcw|Bear Bronson|Conor Claxton|-
+2026-12-12|gcw|Vipress|Dr. Redacted|-
+2026-12-12|gcw|=Atticus Cogar|Nick Gage|gcw-world
