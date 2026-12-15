@@ -12438,5 +12438,53 @@
   "lat": 36.99779,
   "lng": -86.43277,
   "featuring": []
+ },
+ {
+  "id": "wopen-2026-12-14",
+  "promotion": "wopen",
+  "name": "Wrestling Open",
+  "date": "2026-12-14",
+  "time": "7:00 PM",
+  "city": "cranston-ri",
+  "venue": "Rhodes on the Pawtuxet, 60 Rhodes PL",
+  "lat": 41.76775,
+  "lng": -71.39364,
+  "featuring": []
+ },
+ {
+  "id": "wwe-2026-12-14-per",
+  "promotion": "wwe",
+  "name": "Monday Night Raw",
+  "date": "2026-12-14",
+  "time": "TBA",
+  "city": "per",
+  "venue": "RAC Arena",
+  "lat": -31.9523,
+  "lng": 115.8613,
+  "featuring": []
+ },
+ {
+  "id": "wwe-2026-12-14-orl",
+  "promotion": "wwe",
+  "name": "John Cena Classic",
+  "date": "2026-12-14",
+  "time": "TBA",
+  "city": "orl",
+  "venue": "ESPN Wide World of Sports",
+  "lat": 28.5383,
+  "lng": -81.3792,
+  "featuring": []
+ },
+ {
+  "id": "wwn-2026-12-14",
+  "promotion": "wwn",
+  "name": "World Wrestling Network",
+  "date": "2026-12-14",
+  "time": "7:00 PM",
+  "city": "clearwater-fl",
+  "venue": "OCC Road House, 10575 49th ST N",
+  "lat": 27.8684,
+  "lng": -82.7002,
+  "featuring": []
  }
 ]
