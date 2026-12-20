@@ -622,5 +622,6 @@
   {"id":"vineland-nj","name":"Vineland","state":"NJ","lat":39.4864,"lng":-75.026},
   {"id":"freehold-nj","name":"Freehold","state":"NJ","lat":40.2601,"lng":-74.2738},
   {"id":"brick-nj","name":"Brick","state":"NJ","lat":40.059,"lng":-74.111},
-  {"id":"ashford-ct","name":"Ashford","state":"CT","lat":41.8737,"lng":-72.1215}
+  {"id":"ashford-ct","name":"Ashford","state":"CT","lat":41.8737,"lng":-72.1215},
+  {"id":"akron-oh","name":"Akron","state":"OH","lat":41.0814,"lng":-81.519}
 ]
