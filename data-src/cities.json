@@ -649,5 +649,9 @@
   {"id":"victoria-tx","name":"Victoria","state":"TX","lat":28.8053,"lng":-97.0036},
   {"id":"hiddenite-nc","name":"Hiddenite","state":"NC","lat":35.9046,"lng":-81.0784},
   {"id":"madison-tn","name":"Madison","state":"TN","lat":36.2562,"lng":-86.7136},
-  {"id":"tucson-az","name":"Tucson","state":"AZ","lat":32.2217,"lng":-110.9265}
+  {"id":"tucson-az","name":"Tucson","state":"AZ","lat":32.2217,"lng":-110.9265},
+  {"id":"millbrook-al","name":"Millbrook","state":"AL","lat":32.4799,"lng":-86.3619},
+  {"id":"jacksonville-al","name":"Jacksonville","state":"AL","lat":33.8137,"lng":-85.7613},
+  {"id":"homewood-al","name":"Homewood","state":"AL","lat":33.4718,"lng":-86.8008},
+  {"id":"florence-al","name":"Florence","state":"AL","lat":34.7998,"lng":-87.6773}
 ]
