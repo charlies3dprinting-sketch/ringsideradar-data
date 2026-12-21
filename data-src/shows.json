@@ -1,136 +1,5 @@
 [
  {
-  "promotion": "acw-2",
-  "name": "Authentic Championship Wrestling",
-  "date": "2026-12-20",
-  "time": "6:00 PM",
-  "city": "martinez-ga",
-  "venue": "250 Bobby Jones Expy",
-  "lat": 33.5174,
-  "lng": -82.0757,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
- },
- {
-  "promotion": "all-star-wrestling-2",
-  "name": "All Star Wrestling",
-  "date": "2026-12-20",
-  "time": "6:00 PM",
-  "city": "logan-wv",
-  "venue": "Coalfield Jamboree, 308 Main ST",
-  "lat": 37.8487,
-  "lng": -81.9935,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-c5b"
- },
- {
-  "promotion": "american-pro",
-  "name": "American Pro Wrestling",
-  "date": "2026-12-20",
-  "time": "7:00 PM",
-  "city": "mount-hope-wv",
-  "venue": "Bradley-Prosperity Volunteer Fire Department, 5950 Robert C Byrd Dr",
-  "lat": 37.86108,
-  "lng": -81.19595,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
- },
- {
-  "promotion": "east-los-lucha",
-  "name": "East Los Christmas",
-  "date": "2026-12-20",
-  "time": "5:00 PM",
-  "city": "los-angeles-ca",
-  "venue": "2811 E Olympic Blvd",
-  "lat": 34.0522,
-  "lng": -118.2437,
-  "approx": true,
-  "ticketUrl": "https://www.eventbrite.com/e/east-los-christmas-festival-with-toy-giveaway-and-lucha-libre-tickets-1979371813377",
-  "source": "https://www.indydependent.com/full-list-of-events"
- },
- {
-  "promotion": "full-impact-pro",
-  "name": "Full Impact Pro",
-  "date": "2026-12-20",
-  "time": "TBA",
-  "city": "clearwater-fl",
-  "venue": "OCC Road House, 10575 49th ST N",
-  "lat": 27.9658,
-  "lng": -82.8001,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-639"
- },
- {
-  "promotion": "glory-pro",
-  "name": "Glory Pro",
-  "date": "2026-12-20",
-  "time": "3:00 PM",
-  "city": "st-louis-mo",
-  "venue": "South Broadway Athletic Club, 2301 S 7th ST",
-  "lat": 38.6273,
-  "lng": -90.1979,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
- },
- {
-  "promotion": "iron-heart-pro",
-  "name": "Iron Heart Pro",
-  "date": "2026-12-20",
-  "time": "7:00 PM",
-  "city": "hudson-wi",
-  "venue": "Venue TBA",
-  "lat": 44.9747,
-  "lng": -92.7569,
-  "approx": true,
-  "source": "https://www.facebook.com/IronHeartPW1"
- },
- {
-  "promotion": "now",
-  "name": "Northwest Ohio Wrestling",
-  "date": "2026-12-20",
-  "time": "2 PM",
-  "city": "bowling-green-oh",
-  "venue": "1245 W Newton RD",
-  "lat": 41.3748,
-  "lng": -83.6513,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-e47"
- },
- {
-  "promotion": "primal-pro",
-  "name": "Primal Pro Wrestling",
-  "date": "2026-12-20",
-  "time": "5 PM",
-  "city": "chula-vista-ca",
-  "venue": "663 Palomar ST, Ste D",
-  "lat": 32.6401,
-  "lng": -117.0842,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-e47"
- },
- {
-  "promotion": "pro-championship-wrestli",
-  "name": "Pro Championship Wrestling",
-  "date": "2026-12-20",
-  "time": "4:00 PM",
-  "city": "yuba-city-ca",
-  "venue": "1282 Hassett Ave",
-  "lat": 39.10933,
-  "lng": -121.61395,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
- },
- {
-  "promotion": "supreme-pro-wrestl",
-  "name": "Supreme Pro Wrestling",
-  "date": "2026-12-20",
-  "time": "5:00 PM",
-  "city": "elk-grove-ca",
-  "venue": "Soccer World Indoor Arena, 9756 Kent St",
-  "lat": 38.4088,
-  "lng": -121.3716,
-  "approx": true,
-  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
- },
- {
   "promotion": "wopen",
   "name": "Wrestling Open",
   "date": "2026-12-21",
@@ -269,6 +138,18 @@
   "lat": 33.75724,
   "lng": -84.54058,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
+ },
+ {
+  "promotion": "all-pro-wrestling",
+  "name": "All Pro Wrestling",
+  "date": "2026-12-25",
+  "time": "8 PM",
+  "city": "russellville-tn",
+  "venue": "Natl Guard Armory, 5255 E Andrew Johnson Hwy",
+  "lat": 36.2587,
+  "lng": -83.1952,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "apw",
@@ -420,6 +301,18 @@
   "source": "3LW poster emailed by 3legacieswrestling@gmail.com, 2026-12-15"
  },
  {
+  "promotion": "3xw",
+  "name": "3XW",
+  "date": "2026-12-26",
+  "time": "8 PM",
+  "city": "des-moines-ia",
+  "venue": "Wooly's, 504 E Locust ST",
+  "lat": 41.6005,
+  "lng": -93.6091,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "aaa",
   "name": "AAA Live Tour",
   "date": "2026-12-26",
@@ -454,6 +347,18 @@
   "source": "https://www.windycityslam.com/calendar-of-events"
  },
  {
+  "promotion": "american-champions",
+  "name": "American Championship Wrestling",
+  "date": "2026-12-26",
+  "time": "8:30 PM",
+  "city": "boaz-al",
+  "venue": "431 Sports Arena, 233 US Hwy 431",
+  "lat": 34.2007,
+  "lng": -86.1664,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "flex",
   "name": "Finger Lakes Extreme Wrestling",
   "date": "2026-12-26",
@@ -477,6 +382,18 @@
   "approx": true,
   "ticketUrl": "https://www.eventbrite.com/e/dmac-promotions-presents-flex-wrestling-boxing-day-brawl-tickets-2003546750264",
   "source": "https://www.eventbrite.com/e/dmac-promotions-presents-flex-wrestling-boxing-day-brawl-tickets-2003546750264"
+ },
+ {
+  "promotion": "fspw",
+  "name": "Fire Star Pro Wrestling",
+  "date": "2026-12-26",
+  "time": "3 PM",
+  "city": "greensboro-nc",
+  "venue": "Boxcar, 120 W Lewis ST",
+  "lat": 36.0726,
+  "lng": -79.792,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "guardian-sports-en",
@@ -621,6 +538,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
  },
  {
+  "promotion": "ssw",
+  "name": "Southern States Wrestling",
+  "date": "2026-12-26",
+  "time": "7:30 PM",
+  "city": "mount-carmel-tn",
+  "venue": "Armed Forces Reserve Ctr, 399 Hwy 11W",
+  "lat": 35.4978,
+  "lng": -88.0078,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "supreme-wrestling",
   "name": "Supreme Wrestling",
   "date": "2026-12-26",
@@ -701,6 +630,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-0b0"
  },
  {
+  "promotion": "atlanta-e",
+  "name": "Atlanta Wrestling Entertainment",
+  "date": "2026-12-27",
+  "time": "6 PM",
+  "city": "marietta-ga",
+  "venue": "El Palenque Event Ctr, 1477 Roswell RD, Ste 150",
+  "lat": 33.9526,
+  "lng": -84.5499,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "atomic-legacy-wres",
   "name": "Atomic Legacy Wrestling",
   "date": "2026-12-27",
@@ -746,6 +687,18 @@
   "lng": -82.4041,
   "approx": true,
   "source": "https://www.facebook.com/groups/MichiganIndyWrestling"
+ },
+ {
+  "promotion": "ssw",
+  "name": "Southern States Wrestling",
+  "date": "2026-12-27",
+  "time": "3:30 PM",
+  "city": "huntsville-al",
+  "venue": "Jaycee's, 2180 Airport RD SW",
+  "lat": 34.7304,
+  "lng": -86.5859,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "wwe",
@@ -917,6 +870,18 @@
   "source": "https://www.tickettailor.com/events/boomprowrestling/2345761"
  },
  {
+  "promotion": "immortalcw",
+  "name": "Immortal Championship Wrestling",
+  "date": "2026-12-31",
+  "time": "6 PM",
+  "city": "rome-ny",
+  "venue": "Rome Polish House, 415 S George ST",
+  "lat": 43.2129,
+  "lng": -75.4557,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "ovw",
   "name": "Ohio Valley Wrestling",
   "date": "2026-12-31",
@@ -1000,6 +965,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
  },
  {
+  "promotion": "pride-a",
+  "name": "21+ Event",
+  "date": "2027-01-01",
+  "time": "9 PM",
+  "city": "asheville-nc",
+  "venue": "The Odd, 1045 Haywood RD",
+  "lat": 35.6009,
+  "lng": -82.554,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "prosouth-wrestling",
   "name": "ProSouth Wrestling",
   "date": "2027-01-01",
@@ -1073,6 +1050,18 @@
   "source": "https://www.allelitewrestling.com/events/37"
  },
  {
+  "promotion": "american-champions",
+  "name": "American Championship Wrestling",
+  "date": "2027-01-02",
+  "time": "8:30 PM",
+  "city": "boaz-al",
+  "venue": "431 Sports Arena, 233 US Hwy 431",
+  "lat": 34.2007,
+  "lng": -86.1664,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "championship-pro-w",
   "name": "Championship Pro Wrestling",
   "date": "2027-01-02",
@@ -1119,6 +1108,30 @@
   "lng": -85.2941,
   "approx": true,
   "source": "https://independentwrestling.tv/schedule"
+ },
+ {
+  "promotion": "nuelite",
+  "name": "NuElite",
+  "date": "2027-01-02",
+  "time": "7 PM",
+  "city": "valley-al",
+  "venue": "200 Warhawk DR",
+  "lat": 32.8187,
+  "lng": -85.1794,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
+  "promotion": "poww",
+  "name": "POWW",
+  "date": "2027-01-02",
+  "time": "7 PM",
+  "city": "fox-lake-il",
+  "venue": "Am Legion, 703 N Rt 12",
+  "lat": 42.3967,
+  "lng": -88.1837,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "premier-pro",
@@ -1179,6 +1192,18 @@
   "lng": -85.9197,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-248"
+ },
+ {
+  "promotion": "wfc",
+  "name": "Wrestling For A Cause",
+  "date": "2027-01-02",
+  "time": "7 PM",
+  "city": "broken-arrow-ok",
+  "venue": "Property Event Ctr, 11500 S 129th E Ave",
+  "lat": 36.0526,
+  "lng": -95.7908,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "wrestling-evolutio",
@@ -1629,6 +1654,30 @@
   "source": "email from gcwrestling2023@gmail.com 2026-11-29"
  },
  {
+  "promotion": "grind-time",
+  "name": "Firefighter benefit",
+  "date": "2027-01-09",
+  "time": "TBA",
+  "city": "livonia-mi",
+  "venue": "KOC, 19801 Farmington RD",
+  "lat": 42.3684,
+  "lng": -83.3527,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
+  "promotion": "iwc-2",
+  "name": "Independent Wrestling Coalition",
+  "date": "2027-01-09",
+  "time": "7:30 PM",
+  "city": "clyde-nc",
+  "venue": "Fines Creek Comm Ctr, 190 Fines Creek RD",
+  "lat": 35.5334,
+  "lng": -82.9107,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "kentucky-cw",
   "name": "Kentucky Championship Wrestling",
   "date": "2027-01-09",
@@ -1651,6 +1700,18 @@
   "lng": -75.0227,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
+ },
+ {
+  "promotion": "new-born-wrestling",
+  "name": "New Born Wrestling",
+  "date": "2027-01-09",
+  "time": "TBA",
+  "city": "southern-pines-nc",
+  "venue": "Venue on ticket page",
+  "lat": 35.1741,
+  "lng": -79.3923,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "outta-control",
@@ -1699,6 +1760,30 @@
   "lng": -117.8531,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
+ },
+ {
+  "promotion": "rwa",
+  "name": "Renegade Wrestling Alliance",
+  "date": "2027-01-09",
+  "time": "6 PM",
+  "city": "north-scituate-ri",
+  "venue": "Ponaganset HS, 91 Anan Wade RD",
+  "lat": 41.8318,
+  "lng": -71.5873,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
+  "promotion": "rpw",
+  "name": "Rocket Pro Wrestling",
+  "date": "2027-01-09",
+  "time": "5 PM",
+  "city": "joliet-il",
+  "venue": "St. Joseph Park, 700 Theodore ST",
+  "lat": 41.5252,
+  "lng": -88.0834,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "supreme-wrestling",
@@ -1895,6 +1980,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
  },
  {
+  "promotion": "carolina-wrestling",
+  "name": "Carolina Wrestling Academy",
+  "date": "2027-01-14",
+  "time": "6:45 PM",
+  "city": "newport-nc",
+  "venue": "5160 NC-24",
+  "lat": 34.7865,
+  "lng": -76.8591,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "ovw",
   "name": "Ohio Valley Wrestling",
   "date": "2027-01-14",
@@ -2037,6 +2134,30 @@
   "lng": 4.3517,
   "approx": true,
   "source": "https://www.wwe.com/article/wwe-announces-2027-road-to-royal-rumble-tour-across-europe"
+ },
+ {
+  "promotion": "1cw",
+  "name": "1CW",
+  "date": "2027-01-16",
+  "time": "6 PM",
+  "city": "harrington-de",
+  "venue": "Harrington Parks & Rec, 114 E Liberty ST",
+  "lat": 38.9237,
+  "lng": -75.5777,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
+  "promotion": "accw",
+  "name": "Apple City Championship Wrestling",
+  "date": "2027-01-16",
+  "time": "7 PM",
+  "city": "hickory-nc",
+  "venue": "Brookford Town Hall, 1700 S Center ST",
+  "lat": 35.7332,
+  "lng": -81.3412,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "aew",
@@ -2210,6 +2331,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-248"
  },
  {
+  "promotion": "texas-wrestling-ca",
+  "name": "Texas Wrestling Cartel",
+  "date": "2027-01-16",
+  "time": "7 PM",
+  "city": "corpus-christi-tx",
+  "venue": "Holiday Inn Airport, 5549 Leopard ST",
+  "lat": 27.8006,
+  "lng": -97.3964,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "total-f",
   "name": "Winter Maul",
   "date": "2027-01-16",
@@ -2245,6 +2378,18 @@
   "lng": 18.6714,
   "approx": true,
   "source": "https://www.wwe.com/article/wwe-announces-2027-road-to-royal-rumble-tour-across-europe"
+ },
+ {
+  "promotion": "4lpw",
+  "name": "4LPW",
+  "date": "2027-01-17",
+  "time": "6 PM",
+  "city": "decatur-al",
+  "venue": "801 11th ST SE",
+  "lat": 34.6059,
+  "lng": -86.9833,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "acw-2",
@@ -2667,6 +2812,18 @@
   "source": "https://www.facebook.com/pwsymphonylive"
  },
  {
+  "promotion": "pwsymphony",
+  "name": "Pro Wrestling Symphony",
+  "date": "2027-01-23",
+  "time": "7 PM",
+  "city": "madison-tn",
+  "venue": "Eastside Bowl, 1508A Gallatin Pike S",
+  "lat": 36.2562,
+  "lng": -86.7136,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "squared-circle-pro",
   "name": "Squared Circle Pro",
   "date": "2027-01-23",
@@ -2725,6 +2882,18 @@
   "lng": -81.19595,
   "recurring": true,
   "source": "https://www.facebook.com/groups/supportindywrestling/posts/30121441440778982/ (comment by Jonathan Darwin, APW announcer/PR director, 2026-11-02)"
+ },
+ {
+  "promotion": "rising-star-entert",
+  "name": "Rising Star Entertainment Group",
+  "date": "2027-01-24",
+  "time": "7 PM",
+  "city": "san-diego-ca",
+  "venue": "9990 Alesmith CT",
+  "lat": 32.7157,
+  "lng": -117.1647,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "wwe",
@@ -2796,6 +2965,19 @@
   "lat": 28.5383,
   "lng": -81.3792,
   "approx": true
+ },
+ {
+  "promotion": "aew",
+  "name": "AEW: Tucson",
+  "date": "2027-01-27",
+  "time": "6:30 PM",
+  "city": "tucson-az",
+  "venue": "Tucson Arena",
+  "lat": 32.2217,
+  "lng": -110.9265,
+  "approx": true,
+  "ticketUrl": "https://www.axs.com/events/1706374",
+  "source": "https://www.axs.com/teams/1106925/aew-tickets"
  },
  {
   "promotion": "880-wrestling",
@@ -2952,6 +3134,18 @@
   "lng": -83.1102,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-248"
+ },
+ {
+  "promotion": "timebomb",
+  "name": "Timebomb",
+  "date": "2027-01-29",
+  "time": "8 PM",
+  "city": "fargo-nd",
+  "venue": "Magic Factory, 1702 1st Ave N",
+  "lat": 46.8772,
+  "lng": -96.7898,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "wwe",
@@ -3302,6 +3496,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-248"
  },
  {
+  "promotion": "aiw",
+  "name": "Absolute Intense Wrestling",
+  "date": "2027-02-05",
+  "time": "TBA",
+  "city": "lkwd",
+  "venue": "The Roxy @ Mahall's, 13200 Madison Ave",
+  "lat": 41.482,
+  "lng": -81.7982,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "apw",
   "name": "Action Packed Wrestling",
   "date": "2027-02-05",
@@ -3423,6 +3629,30 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-248"
  },
  {
+  "promotion": "wwp",
+  "name": "Wrestling With Purpose",
+  "date": "2027-02-05",
+  "time": "7:15 PM",
+  "city": "pembroke-nc",
+  "venue": "Pembroke Rescue Squad, 564 Candy Park RD",
+  "lat": 34.6802,
+  "lng": -79.195,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
+  "promotion": "outlaw-wrestling-s",
+  "name": "Outlaw Wrestling Society",
+  "date": "2027-02-06",
+  "time": "TBA",
+  "city": "mount-vernon-al",
+  "venue": "Happy Flea Market, 19515 US-43",
+  "lat": 31.0852,
+  "lng": -88.0133,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "outta-control",
   "name": "Outta Control Wrestling",
   "date": "2027-02-06",
@@ -3471,6 +3701,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-248"
  },
  {
+  "promotion": "tcw-3",
+  "name": "St. Jude's Benefit",
+  "date": "2027-02-06",
+  "time": "7 PM",
+  "city": "lumberton-nc",
+  "venue": "1027 US 74",
+  "lat": 34.6183,
+  "lng": -79.0105,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "tennessee-all-pro",
   "name": "Tennessee All-Pro Wrestling",
   "date": "2027-02-06",
@@ -3494,6 +3736,18 @@
   "approx": true,
   "source": "https://tnawrestling.com/events",
   "ticketUrl": "https://www.etix.com/ticket/p/61642981/tna-wrestling-presents-impacton-amc-san-antonio-boeing-center-at-tech-port"
+ },
+ {
+  "promotion": "venom-championship",
+  "name": "Venom Championship Wrestling",
+  "date": "2027-02-06",
+  "time": "TBA",
+  "city": "sylacauga-al",
+  "venue": "J Craig Smith Comm Ctr, 2 W 8th ST",
+  "lat": 33.1732,
+  "lng": -86.2516,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "wwe",
@@ -3545,6 +3799,18 @@
   "source": "https://www.facebook.com/groups/supportindywrestling/posts/30121441440778982/ (comment by Jonathan Darwin, APW announcer/PR director, 2026-11-02)"
  },
  {
+  "promotion": "from-burbank",
+  "name": "Wrestling Warzone SoCal",
+  "date": "2027-02-07",
+  "time": "5 PM",
+  "city": "burbank-ca",
+  "venue": "AKS Stages, 1101 W Isabel ST",
+  "lat": 34.1808,
+  "lng": -118.309,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "green-mountain-wre",
   "name": "Green Mountain Wrestling",
   "date": "2027-02-07",
@@ -3555,6 +3821,18 @@
   "lng": -72.502,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
+ },
+ {
+  "promotion": "pro-wrestling-hype",
+  "name": "Pro Wrestling Hype",
+  "date": "2027-02-07",
+  "time": "3 PM",
+  "city": "charlotte-nc",
+  "venue": "Brewers, 4001 Yancey RD",
+  "lat": 35.2271,
+  "lng": -80.8431,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "sicw",
@@ -3663,6 +3941,18 @@
   "lng": -79.9959,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
+ },
+ {
+  "promotion": "carolina-wrestling",
+  "name": "Carolina Wrestling Academy",
+  "date": "2027-02-11",
+  "time": "6:45 PM",
+  "city": "newport-nc",
+  "venue": "5160 NC-24",
+  "lat": 34.7865,
+  "lng": -76.8591,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "ovw",
@@ -4049,6 +4339,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
  },
  {
+  "promotion": "ring-of-fire",
+  "name": "Ring of Fire",
+  "date": "2027-02-19",
+  "time": "7 PM",
+  "city": "hiddenite-nc",
+  "venue": "316 Hiddenite Church RD",
+  "lat": 35.9046,
+  "lng": -81.0784,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "southern-f",
   "name": "Southern Wrestling Federation",
   "date": "2027-02-19",
@@ -4097,6 +4399,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
  },
  {
+  "promotion": "advanced-pro-wrestling",
+  "name": "Advanced Pro Wrestling",
+  "date": "2027-02-20",
+  "time": "7 PM",
+  "city": "cleburne-tx",
+  "venue": "JN Long Cultural Arts Ctr, 425 Granbury ST",
+  "lat": 32.3476,
+  "lng": -97.3867,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "aiwf-mid-atlantic",
   "name": "AIWF Mid-Atlantic",
   "date": "2027-02-20",
@@ -4106,6 +4420,18 @@
   "lat": 36.51706,
   "lng": -80.61667,
   "source": "promoter email (aiwf20@hotmail.com) 2026-11-24"
+ },
+ {
+  "promotion": "below-zero",
+  "name": "Below Zero Wrestling",
+  "date": "2027-02-20",
+  "time": "6 PM",
+  "city": "west-fargo-nd",
+  "venue": "Butler Arena, Red River Fairgrounds, 1805 Main Ave W",
+  "lat": 46.875,
+  "lng": -96.9004,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "outta-control",
@@ -4468,6 +4794,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-c5b"
  },
  {
+  "promotion": "mega-championship",
+  "name": "Mega Championship Wrestling",
+  "date": "2027-02-27",
+  "time": "4 PM",
+  "city": "olmsted-falls-oh",
+  "venue": "Olmsted Comm Ctr, 8170 Mapleway DR",
+  "lat": 41.3751,
+  "lng": -81.9082,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "premier-pro",
   "name": "Premier Pro Wrestling",
   "date": "2027-02-27",
@@ -4504,6 +4842,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-c5b"
  },
  {
+  "promotion": "wrestling-evolutio",
+  "name": "Wrestling Evolution",
+  "date": "2027-02-27",
+  "time": "7 PM",
+  "city": "denver-nc",
+  "venue": "Cross Country Campgrounds, 6254 NC-150 E",
+  "lat": 35.5313,
+  "lng": -81.0298,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "american-pro",
   "name": "American Pro Wrestling",
   "date": "2027-02-28",
@@ -4514,6 +4864,18 @@
   "lng": -81.1643,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
+ },
+ {
+  "promotion": "loko",
+  "name": "Lucha Pro",
+  "date": "2027-02-28",
+  "time": "TBA",
+  "city": "victoria-tx",
+  "venue": "Rustic Ranch, 1301 Tristan ST",
+  "lat": 28.8053,
+  "lng": -97.0036,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "mcw",
@@ -4742,6 +5104,18 @@
   "lng": -83.1102,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
+ },
+ {
+  "promotion": "fight-for-glory",
+  "name": "Fight For Glory",
+  "date": "2027-03-06",
+  "time": "7 PM",
+  "city": "wake-forest-nc",
+  "venue": "405 Brooks ST",
+  "lat": 35.9799,
+  "lng": -78.5097,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "mcw",
@@ -5091,6 +5465,18 @@
   "source": "https://www.windycityslam.com/calendar-of-events"
  },
  {
+  "promotion": "advanced-pro-wrestling",
+  "name": "Advanced Pro Wrestling",
+  "date": "2027-03-13",
+  "time": "7 PM",
+  "city": "cleburne-tx",
+  "venue": "JN Long Cultural Arts Ctr, 425 Granbury ST",
+  "lat": 32.3476,
+  "lng": -97.3867,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "gcw-2",
   "name": "Clash at the Colosseum",
   "date": "2027-03-13",
@@ -5295,6 +5681,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
  },
  {
+  "promotion": "aiw",
+  "name": "Absolute Intense Wrestling",
+  "date": "2027-03-19",
+  "time": "7:30 PM",
+  "city": "cle",
+  "venue": "Globe Iron, 2325 Elm ST",
+  "lat": 41.4993,
+  "lng": -81.6944,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "apw",
   "name": "Action Packed Wrestling",
   "date": "2027-03-19",
@@ -5305,6 +5703,18 @@
   "lng": -81.2143,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
+ },
+ {
+  "promotion": "ewf",
+  "name": "Empire Wrestling Federation",
+  "date": "2027-03-19",
+  "time": "8 PM",
+  "city": "rialto-ca",
+  "venue": "Elks, 1540 W Rialto Ave",
+  "lat": 34.1064,
+  "lng": -117.3703,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "explosive-pro",
@@ -5472,6 +5882,18 @@
   "lng": -90.9751,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
+ },
+ {
+  "promotion": "palmetto-championship-wr",
+  "name": "Palmetto Championship Wrestling",
+  "date": "2027-03-20",
+  "time": "TBA",
+  "city": "florence-sc",
+  "venue": "3300 W Radio DR",
+  "lat": 34.1954,
+  "lng": -79.7626,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "premier-pro",
@@ -5966,6 +6388,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
  },
  {
+  "promotion": "advanced-pro-wrestling",
+  "name": "Advanced Pro Wrestling",
+  "date": "2027-04-03",
+  "time": "7 PM",
+  "city": "cleburne-tx",
+  "venue": "JN Long Cultural Arts Ctr, 425 Granbury ST",
+  "lat": 32.3476,
+  "lng": -97.3867,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "billy-pace-memoria",
   "name": "Billy Pace Memorial Championship Wrestling",
   "date": "2027-04-03",
@@ -6411,6 +6845,18 @@
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-874"
  },
  {
+  "promotion": "ewf",
+  "name": "Empire Wrestling Federation",
+  "date": "2027-04-16",
+  "time": "8 PM",
+  "city": "rialto-ca",
+  "venue": "Elks, 1540 W Rialto Ave",
+  "lat": 34.1064,
+  "lng": -117.3703,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
   "promotion": "explosive-pro",
   "name": "Explosive Pro Wrestling",
   "date": "2027-04-16",
@@ -6589,6 +7035,18 @@
   "lng": -85.9197,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-c5b"
+ },
+ {
+  "promotion": "upw",
+  "name": "NC Sports Con",
+  "date": "2027-04-17",
+  "time": "3 PM",
+  "city": "wendell-nc",
+  "venue": "Wendell Comm Ctr, 601 W 3rd ST",
+  "lat": 35.781,
+  "lng": -78.3697,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "american-pro",
@@ -6781,6 +7239,30 @@
   "lng": -83.1102,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
+ },
+ {
+  "promotion": "advanced-pro-wrestling",
+  "name": "Advanced Pro Wrestling",
+  "date": "2027-04-24",
+  "time": "7 PM",
+  "city": "cleburne-tx",
+  "venue": "JN Long Cultural Arts Ctr, 425 Granbury ST",
+  "lat": 32.3476,
+  "lng": -97.3867,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
+  "promotion": "ewf",
+  "name": "Tamale Festival",
+  "date": "2027-04-24",
+  "time": "TBA",
+  "city": "riverside-ca",
+  "venue": "Tamale Festival, 3885 Market ST",
+  "lat": 33.9534,
+  "lng": -117.3962,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "gcw-2",
@@ -7706,6 +8188,18 @@
   "lng": -84.388,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
+ },
+ {
+  "promotion": "ewf",
+  "name": "Empire Wrestling Federation",
+  "date": "2027-05-21",
+  "time": "8 PM",
+  "city": "rialto-ca",
+  "venue": "Elks, 1540 W Rialto Ave",
+  "lat": 34.1064,
+  "lng": -117.3703,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "explosive-pro",
@@ -8643,6 +9137,30 @@
   "lng": -82.8001,
   "approx": true,
   "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-7ff"
+ },
+ {
+  "promotion": "ewf",
+  "name": "Empire Wrestling Federation",
+  "date": "2027-06-18",
+  "time": "8 PM",
+  "city": "rialto-ca",
+  "venue": "Elks, 1540 W Rialto Ave",
+  "lat": 34.1064,
+  "lng": -117.3703,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
+ },
+ {
+  "promotion": "breaking-point",
+  "name": "Breaking Point Wrestling",
+  "date": "2027-06-26",
+  "time": "12:30 PM",
+  "city": "mount-holly-nj",
+  "venue": "Rancocas Valley Regional HS, 520 Hedding Jacksonville RD",
+  "lat": 39.9929,
+  "lng": -74.7877,
+  "approx": true,
+  "source": "https://wrestlereality.substack.com/p/upcoming-independent-wrestling-events-5a6"
  },
  {
   "promotion": "iron-heart-pro",

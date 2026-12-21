@@ -534,3 +534,46 @@
 2026-12-12|gcw|Bear Bronson|Conor Claxton|-
 2026-12-12|gcw|Vipress|Dr. Redacted|-
 2026-12-12|gcw|=Atticus Cogar|Nick Gage|gcw-world
+2026-12-14|wwe|Bayley|Stephanie Vaquer|-
+2026-12-14|wwe|LA Knight|JD McDonagh|-
+2026-12-14|wwe|Seth Rollins|Royce Keys|-
+2026-12-15|nxt|Lizzy Rain|Kali Armstrong|-
+2026-12-15|nxt|EK Prosper|Tristan Angels|-
+2026-12-16|aew|Jon Moxley|Nick Wayne|-
+2026-12-16|aew|Konosuke Takeshita|Ricochet|-
+2026-12-16|aew|Darby Allin|Wardlow|aew-tnt
+2026-12-16|aew|Queen Aminata|Thunder Rosa|aew-tbs
+2026-12-16|aew|Hangman Adam Page|Brody King|-
+2026-12-16|aew|=Kevin Knight|Mike Bailey|-
+2026-12-16|aew|Jay White|Bandido|-
+2026-12-18|wwe|Chelsea Green|Blake Monroe|-
+2026-12-18|wwe|Gunther|Nathan Frazer|-
+2026-12-18|wwe|Damian Priest|Trick Williams|wwe-us
+2026-12-19|aew|Megan Bayne|Thunder Rosa|-
+2026-12-19|aew|Queen Aminata|Lena Kross|aew-tbs
+2026-12-19|aew|Ilja Dragunov|Hechicero|aew-natl
+2026-12-19|aew|Jon Moxley|Jay White|-
+2026-12-19|aew|Hangman Adam Page|Orange Cassidy|-
+2026-12-19|aew|Darby Allin|Mike Bailey, Kevin Knight|aew-tnt
+2026-12-19|aew|Mercedes Moné|Starlight Kid|aew-women
+2026-12-19|aew|Jon Moxley|Hangman Adam Page|aew-cont
+2026-12-19|aew|MJF|Kyle Fletcher|aew-world
+2026-12-12|victorypro|Nat Castle|Alivia Rose|-
+2026-12-12|victorypro|Journey Burke|Roxanne Fury|-
+2026-12-12|victorypro|Rex Lawless|Anthony Gangone|-
+2026-12-12|victorypro|Jason Void|Tommy Heartfelt|-
+2026-12-12|victorypro|Kalypto|Tiphani Grady|-
+2026-12-12|victorypro|David Graham|Mister Tibbs|-
+2026-12-17|wopen|El Jhonny Santos|J Boujii|-
+2026-12-17|wopen|Kylie Alexa|Alivia Rose|-
+2026-12-17|wopen|Danny Miles|AZ|-
+2026-12-17|wopen|Jodi Aura|Rex Lawless|-
+2026-12-17|wopen|Armani Kayos|Julezee|-
+2026-12-17|wopen|Kylon King|Aaron Ortiz|-
+2026-12-17|f1rst|Darin Corbin|Jake Manning|-
+2026-12-17|f1rst|Alex Windsor|Skye Blue|-
+2026-12-17|f1rst|Brandon Gore|Serpentico|-
+2026-12-17|f1rst|Roderick Strong|Stokely Hathaway|-
+2026-12-17|f1rst|Marina Shafir|Stokely Hathaway|-
+2026-12-17|f1rst|Troy Strong|Stokely Hathaway|-
+2026-12-17|f1rst|Jon Moxley|Marina Shafir|-

@@ -1,6 +1,6 @@
 {
  "_help": "Watch tab. series = weekly shows (day 0=Sun..6=Sat, time in tz, access free|sub|ppv). specials = one-off PLEs/PPVs/streaming specials. changes = date-specific moves or pre-emptions for a series (off: true, or to: new date / time). Only list what a source confirms. Times are local to tz. platforms = streaming services indie promotions use (from promotions.json `watch`): access free|sub, null = not a stream. Every upcoming indie show (tier 1-3) whose promotion lists one of these is added to specials automatically for the next indieDays days, sorted by date, majors first.",
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "platforms": {
   "IWTV": {
    "access": "sub",
@@ -1661,6 +1661,34 @@
    "access": "sub",
    "venue": "State Farm Stadium, Glendale, AZ",
    "source": "https://www.wwe.com/shows/royalrumble/royal-rumble-2027"
+  },
+  {
+   "id": "iwtv-northshore-2027-01-09",
+   "promotion": "northshore",
+   "name": "NSPW: Kick Off 2027",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
+  },
+  {
+   "id": "iwtv-chicagostyle-2027-01-15",
+   "promotion": "chicagostyle",
+   "name": "Chicago Style Wrestling: 2027 Season Premiere",
+   "date": "2027-01-15",
+   "time": "20:30",
+   "tz": "America/New_York",
+   "where": [
+    "IWTV"
+   ],
+   "access": "ppv",
+   "note": "Live on IWTV (listed as PPV on the IWTV schedule).",
+   "source": "https://independentwrestling.tv/schedule"
   }
  ],
  "changes": [
