@@ -4433,13 +4433,14 @@
   "promotion": "immortalcw",
   "name": "Immortal Championship Wrestling",
   "date": "2027-02-20",
-  "time": "TBA",
-  "city": "rome-ny",
-  "venue": "Venue TBA",
-  "lat": 43.2129,
-  "lng": -75.4557,
+  "time": "6:45 PM",
+  "city": "st-johnsville-ny",
+  "venue": "OESJ High School",
+  "lat": 43.0001,
+  "lng": -74.6771,
   "approx": true,
-  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22"
+  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22; venue/time update email 2026-12-23",
+  "ticketUrl": "https://a.purplepass.com/kombat8"
  },
  {
   "promotion": "new-south",
@@ -5897,13 +5898,14 @@
   "promotion": "immortalcw",
   "name": "Immortal Championship Wrestling",
   "date": "2027-03-20",
-  "time": "TBA",
-  "city": "rome-ny",
-  "venue": "Venue TBA",
-  "lat": 43.2129,
-  "lng": -75.4557,
+  "time": "6:45 PM",
+  "city": "johnstown-ny",
+  "venue": "Johnstown High School",
+  "lat": 43.0067,
+  "lng": -74.3674,
   "approx": true,
-  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22"
+  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22; venue/time update email 2026-12-23",
+  "ticketUrl": "https://a.purplepass.com/icwbiz"
  },
  {
   "promotion": "mcw",
@@ -7856,13 +7858,13 @@
   "promotion": "immortalcw",
   "name": "Immortal Championship Wrestling",
   "date": "2027-05-08",
-  "time": "TBA",
+  "time": "6:45 PM",
   "city": "rome-ny",
-  "venue": "Venue TBA",
+  "venue": "Kennedy Arena",
   "lat": 43.2129,
   "lng": -75.4557,
   "approx": true,
-  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22"
+  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22; venue/time update email 2026-12-23"
  },
  {
   "promotion": "premier-pro",
@@ -9141,13 +9143,13 @@
   "promotion": "immortalcw",
   "name": "Immortal Championship Wrestling",
   "date": "2027-06-12",
-  "time": "TBA",
+  "time": "6:45 PM",
   "city": "rome-ny",
   "venue": "Venue TBA",
   "lat": 43.2129,
   "lng": -75.4557,
   "approx": true,
-  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22"
+  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22; venue/time update email 2026-12-23"
  },
  {
   "promotion": "outta-control",
@@ -9298,13 +9300,13 @@
   "promotion": "immortalcw",
   "name": "Immortal Championship Wrestling",
   "date": "2027-07-17",
-  "time": "TBA",
+  "time": "6:45 PM",
   "city": "rome-ny",
   "venue": "Venue TBA",
   "lat": 43.2129,
   "lng": -75.4557,
   "approx": true,
-  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22"
+  "source": "email from immortalwrestling@yahoo.com (Nick) 2026-12-22; venue/time update email 2026-12-23"
  },
  {
   "promotion": "planet-pro-wrestli",
