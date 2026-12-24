@@ -653,5 +653,7 @@
   {"id":"millbrook-al","name":"Millbrook","state":"AL","lat":32.4799,"lng":-86.3619},
   {"id":"jacksonville-al","name":"Jacksonville","state":"AL","lat":33.8137,"lng":-85.7613},
   {"id":"homewood-al","name":"Homewood","state":"AL","lat":33.4718,"lng":-86.8008},
-  {"id":"florence-al","name":"Florence","state":"AL","lat":34.7998,"lng":-87.6773}
+  {"id":"florence-al","name":"Florence","state":"AL","lat":34.7998,"lng":-87.6773},
+  {"id":"st-johnsville-ny","name":"St. Johnsville","state":"NY","lat":43.0001,"lng":-74.6771},
+  {"id":"johnstown-ny","name":"Johnstown","state":"NY","lat":43.0067,"lng":-74.3674}
 ]
