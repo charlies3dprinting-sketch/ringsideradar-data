@@ -1,6 +1,6 @@
 {
  "_help": "Watch tab. series = weekly shows (day 0=Sun..6=Sat, time in tz, access free|sub|ppv). specials = one-off PLEs/PPVs/streaming specials. changes = date-specific moves or pre-emptions for a series (off: true, or to: new date / time). Only list what a source confirms. Times are local to tz. platforms = streaming services indie promotions use (from promotions.json `watch`): access free|sub, null = not a stream. Every upcoming indie show (tier 1-3) whose promotion lists one of these is added to specials automatically for the next indieDays days, sorted by date, majors first.",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "platforms": {
   "IWTV": {
    "access": "sub",
@@ -1705,6 +1705,14 @@
    "date": "2026-10-14",
    "note": "Combined Dynamite/Collision episode, followed by the WrestleDream countdown show.",
    "source": "https://www.f4wonline.com/news/aew/aew-tnt-tbs-hbo-max-schedule-updates-october-2026/"
+  },
+  {
+   "series": "dynamite",
+   "date": "2026-12-30",
+   "to": "2027-01-01",
+   "time": "15:30",
+   "note": "New Year’s Smash: Dynamite airs Friday afternoon, New Year’s Day, from Gateway Arena, Atlanta.",
+   "source": "https://www.allelitewrestling.com/aew-events"
   }
  ]
 }

@@ -655,5 +655,9 @@
   {"id":"homewood-al","name":"Homewood","state":"AL","lat":33.4718,"lng":-86.8008},
   {"id":"florence-al","name":"Florence","state":"AL","lat":34.7998,"lng":-87.6773},
   {"id":"st-johnsville-ny","name":"St. Johnsville","state":"NY","lat":43.0001,"lng":-74.6771},
-  {"id":"johnstown-ny","name":"Johnstown","state":"NY","lat":43.0067,"lng":-74.3674}
+  {"id":"johnstown-ny","name":"Johnstown","state":"NY","lat":43.0067,"lng":-74.3674},
+  {"id":"sunman-in","name":"Sunman","state":"IN","lat":39.237,"lng":-85.0947},
+  {"id":"swansea-ma","name":"Swansea","state":"MA","lat":41.7482,"lng":-71.1898},
+  {"id":"claremont-nh","name":"Claremont","state":"NH","lat":43.3767,"lng":-72.3468},
+  {"id":"sugar-land-tx","name":"Sugar Land","state":"TX","lat":29.6197,"lng":-95.635}
 ]
