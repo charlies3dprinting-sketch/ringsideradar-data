@@ -14298,5 +14298,41 @@
   "lat": 37.0299,
   "lng": -76.3452,
   "featuring": []
+ },
+ {
+  "id": "wopen-2026-12-28",
+  "promotion": "wopen",
+  "name": "Wrestling Open",
+  "date": "2026-12-28",
+  "time": "7:00 PM",
+  "city": "cranston-ri",
+  "venue": "Rhodes on the Pawtuxet, 60 Rhodes PL",
+  "lat": 41.76775,
+  "lng": -71.39364,
+  "featuring": []
+ },
+ {
+  "id": "wwe-2026-12-28",
+  "promotion": "wwe",
+  "name": "Raw & SmackDown: Two Shows, One Night",
+  "date": "2026-12-28",
+  "time": "TBA",
+  "city": "tpa",
+  "venue": "Benchmark International Arena",
+  "lat": 27.9506,
+  "lng": -82.4572,
+  "featuring": []
+ },
+ {
+  "id": "wwn-2026-12-28",
+  "promotion": "wwn",
+  "name": "World Wrestling Network",
+  "date": "2026-12-28",
+  "time": "7:00 PM",
+  "city": "clearwater-fl",
+  "venue": "OCC Road House, 10575 49th ST N",
+  "lat": 27.8684,
+  "lng": -82.7002,
+  "featuring": []
  }
 ]
